@@ -10776,5 +10776,199 @@
         "text": "See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "茶水间英文 - 11月30日 | 三万亿大合并、AI办公来袭、海鹰遭逆转",
+    "word_count": 856,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-11-30.mp3",
+    "hook": "A three-trillion-dollar Musk merger, Amazon's AI office apps, and a Seahawks heartbreaker in Santa Clara.",
+    "summary": "SpaceX 与特斯拉的合并谈判进入收尾阶段，有望成为史上最大并购；亚马逊发布 AI 原生办公套件叫板微软与谷歌；海鹰队下半场崩盘，被四九人队十七分逆转。",
+    "topics": [
+      {
+        "name": "三万亿大合并",
+        "start": 2,
+        "end": 12
+      },
+      {
+        "name": "AI办公来袭",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "name": "海鹰遭逆转",
+        "start": 21,
+        "end": 28
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "tie-up",
+        "合并；联手"
+      ],
+      [
+        "all-stock deal",
+        "全股票交易"
+      ],
+      [
+        "exchange ratio",
+        "换股比例"
+      ],
+      [
+        "premium",
+        "溢价；超出市价的部分"
+      ],
+      [
+        "bolted on",
+        "外挂的；硬加上去的"
+      ],
+      [
+        "AI agent",
+        "AI 智能体；能自主干活的 AI"
+      ],
+      [
+        "season sweep",
+        "赛季横扫；主客场双杀"
+      ],
+      [
+        "seal the win",
+        "锁定胜局"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, friends, and welcome back to the Water Cooler. It is Monday, November thirtieth, and we are back after a long Thanksgiving weekend."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And I am Jordan. Quick score update first, because yesterday we promised you the score. The Forty Niners beat the Seahawks twenty to seventeen. We will break down that wild second half in a bit."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yeah, Seahawks fans, maybe grab an extra coffee for this one. But first, the biggest business story in the world right now, and it is a monster."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Oh, I know where this is going. Rockets meet cars?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "SpaceX and Tesla are closing in on a merger. The Wall Street Journal says the two companies could reach a deal before the end of the year, and the combined company would be worth more than three trillion dollars."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Three trillion. That would make it the biggest tie-up in corporate history, by a mile."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Right. SpaceX is worth around one point eight trillion dollars, Tesla is around one point six trillion, and together they would sit among the most valuable companies on the planet."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the funny part is, Elon Musk himself is not even allowed in the room. Both boards set up special committees of independent directors to negotiate the terms, because Musk runs both companies."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Exactly. Five directors are doing the talking, and the big question is the exchange ratio, basically how many SpaceX shares each Tesla share turns into. This would be an all-stock deal, so no cash changes hands."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And Tesla shareholders would probably want a premium of around twenty percent or more, because more than half of all Tesla shares have to vote yes for this to happen."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Musk says the point is the overlap. Rockets, cars, robots, they all need the same stuff now, A I models, chip design, data centers. So why keep them apart?"
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It is still not a done deal, though. Nothing is signed, and the talks could drag into early next year. But Tesla holds its annual meeting on Thursday, so expect a lot of questions."
+      },
+      {
+        "speaker": "Alex",
+        "text": "For sure. So, steal this one for the office. Did you hear SpaceX and Tesla might become one company?"
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Okay, from rockets and cars to something a lot closer to your desk. Amazon just jumped into the office software war."
+      },
+      {
+        "speaker": "Alex",
+        "text": "At its big re:Invent conference in Las Vegas, Amazon unveiled Quick Docs, Quick Sheets, and Quick Slides, its own A I native rivals to Word, Excel, and PowerPoint."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Wait, Amazon makes office apps now? I thought they just sold us everything else."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That is the idea. The pitch is that these apps are built from the ground up for people and A I agents to work in the same file together. The agent gets its own cursor, takes assignments, suggests edits, and you approve them."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "So instead of A I bolted on as a little sidebar helper, it is actually in the document doing the work."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Exactly. Quick Sheets can run more than five hundred functions, pull in fresh data, and keep itself updated. Microsoft has Copilot, Google has Gemini, and now Amazon wants a seat at the table."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the timing is interesting, because this comes just weeks after that huge Microsoft three sixty five outage that locked people out of Outlook and Teams all over the world."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Quick Docs arrives in preview in December, Sheets and Slides follow in January, and paid plans start at twenty dollars per user per month. So here is your line. So apparently your next spreadsheet might update itself."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "All right, time for the game. And Seahawks fans, I did warn you to grab coffee."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Yeah, this one hurt. Seattle led seventeen to three at halftime, and then the second half happened."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The Forty Niners scored seventeen unanswered points. Mac Jones, the backup quarterback making his first start of the season, threw two touchdown passes after the break."
+      },
+      {
+        "speaker": "Alex",
+        "text": "George Kittle caught one late in the third quarter, then Christian McCaffrey tied it up, and Eddy Pineiro kicked a twenty-two yard field goal with about three minutes left."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And with eight seconds left, Sam Darnold threw his second interception of the quarter, and that sealed the win. Forty Niners twenty, Seahawks seventeen."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The Niners defense was unreal, nine sacks on the day, and Darnold threw two interceptions in the fourth quarter. Even the coach is now facing questions about a possible quarterback change."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The win gives San Francisco the season sweep, and at ten and one, they have the inside track on the top seed in the N F C. Seattle falls to six and five, and the defending champions are suddenly in real danger of missing the playoffs."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Brutal. And your line for today is simple. Did you catch the Seahawks game yesterday? What a collapse."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is our show for today. Three trillion dollar mergers, A I office apps, and a Seahawks heartbreaker."
+      },
+      {
+        "speaker": "Alex",
+        "text": "We will be back tomorrow, and we will bring you the latest on those SpaceX and Tesla talks. If anything moves, you will hear it here first."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Have a great Monday, everyone. Go out there and steal some small talk."
+      },
+      {
+        "speaker": "Alex",
+        "text": "See you tomorrow."
+      }
+    ]
   }
 ]
