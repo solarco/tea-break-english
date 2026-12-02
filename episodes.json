@@ -11144,5 +11144,183 @@
         "text": "See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "茶水间英文 - 12月2日 | 巴菲特去世、谷歌改隐私、女足四球大胜",
+    "word_count": 802,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-02.mp3",
+    "hook": "Buffett's farewell at 96, Google's AI opt-out, and a four-nil Lionesses rout.",
+    "summary": "股神巴菲特以96岁高龄去世，谷歌松口让用户不用关记录也能拒绝AI训练，英格兰女足4比0大胜乌克兰、一只脚踏进世界杯。",
+    "topics": [
+      {
+        "name": "巴菲特去世",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "name": "谷歌改隐私",
+        "start": 12,
+        "end": 18
+      },
+      {
+        "name": "女足四球大胜",
+        "start": 19,
+        "end": 25
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "the Oracle of Omaha",
+        "奥马哈先知；股神巴菲特的绰号"
+      ],
+      [
+        "textile maker",
+        "纺织企业"
+      ],
+      [
+        "step down",
+        "卸任；退下来"
+      ],
+      [
+        "all or nothing",
+        "要么全有，要么全无；二选一"
+      ],
+      [
+        "opt out",
+        "选择退出；主动不参与"
+      ],
+      [
+        "chalk off",
+        "判无效；取消（进球）"
+      ],
+      [
+        "stoppage time",
+        "伤停补时"
+      ],
+      [
+        "one foot in",
+        "一只脚已经踏进；胜券在握"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, friends, and welcome back to the Water Cooler. Happy Wednesday. It is December second, and we have a big show for you today."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And I am Jordan. Quick heads up first. Tesla holds its annual meeting tomorrow, Thursday, at three in the afternoon Central time, at its Gigafactory in Texas, and you can watch it online."
+      },
+      {
+        "speaker": "Alex",
+        "text": "On the ballot, shareholders vote on reelecting Elon Musk and two other directors, on executive pay, and on the auditor. But the merger with SpaceX is not on the ballot at all."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is what everyone will be listening for. Any hint about the SpaceX deal, plus updates on Robotaxi, the Cybercab, and the Optimus robot. Online voting closes tonight at eleven fifty nine Eastern time."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Now the biggest story of the day, and honestly, of the year in business. Warren Buffett has died at ninety six."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Berkshire Hathaway confirmed it on Tuesday. He passed away peacefully, and the company did not share a cause of death."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Buffett was known everywhere as the Oracle of Omaha. Back in nineteen sixty five, he took control of Berkshire Hathaway, a struggling textile maker worth about twenty million dollars."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And he turned it into a company worth about one point two trillion dollars. The share price rose five million five hundred thousand percent between nineteen sixty four and his retirement."
+      },
+      {
+        "speaker": "Alex",
+        "text": "He stepped down as chief executive at the end of twenty twenty five, and Greg Abel took over on January first. Then in September, he gave up the chairman job too, and his son Howard took that seat."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "His company owns Geico, Dairy Queen, Duracell, and See's Candies, and his fortune was about one hundred sixty billion dollars."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Berkshire says it will honor him at its next annual meeting. He famously kept things simple, still living in the Omaha house he bought back in nineteen fifty eight."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "If you only remember one line today, make it this one. Did you hear Warren Buffett passed away at ninety six? The Oracle of Omaha is gone."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Now, something completely different, and much closer to home. Google just gave you a new choice about your own data."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "On Monday, Google announced a new setting. You can keep your search history turned on, and still opt out of letting Google use your future searches to train its A I models."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Until now, it was all or nothing. To stop Google training on your searches, you had to turn off your search history completely, and lose all the handy stuff that comes with it."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Exactly. Your history powers personalized results, and now you can keep those perks without handing your searches to the A I. The setting covers Search, Maps, Shopping, Flights, Hotels, News, and Translate."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Two catches, though. It only covers future activity, so anything Google already collected can stay in its training data, and it rolls out over the coming months, so you might not see the switch yet."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It sits on the Search Services History page in your Google account. The switch is called Allow model training with your Search Services History. Uncheck it when it shows up."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Google is not saying yet whether it will be on or off by default, so keep an eye out. Here is how you bring it up at work. So apparently Google finally lets you keep your search history without feeding it to its A I."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And now, over to the football pitch, and a scoreline that sounds like a typo. England thrashed Ukraine four nil."
+      },
+      {
+        "speaker": "Alex",
+        "text": "This was the first leg of the Women's World Cup playoff final, played on Tuesday in Spain, since Ukraine are playing their home games abroad."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "England were frustrated for a long time, hitting the woodwork twice and having a goal chalked off, and only broke through in first half stoppage time, when a Ukraine defender turned a corner into her own net."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Then Alessia Russo made it two in the sixty third minute, and Georgia Stanway scored twice in three minutes near the end."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Stanway now has eight goals in this qualifying campaign, the most on the team, and Russo has seven. And get this, England have won fifty of their last fifty five World Cup qualifiers."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The second leg is on Saturday at Wembley, and the winners go to next summer's World Cup in Brazil. England are missing big names like Lauren James and Lauren Hemp, and they still won four nil."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the line to steal here is easy. Did you catch the Lionesses? Four nil, and they are basically one foot in Brazil."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That is our show for today. A legend says goodbye, Google hands you a new privacy switch, and England are one step from Brazil."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Have a great Wednesday, everyone. Go out there and steal some small talk."
+      },
+      {
+        "speaker": "Alex",
+        "text": "See you tomorrow."
+      }
+    ]
   }
 ]
