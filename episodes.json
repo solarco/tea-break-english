@@ -11322,5 +11322,183 @@
         "text": "See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "茶水间英文 - 12月3日 | 霍尔木兹遇袭、比特币大跌、坏痞兔五连冠",
+    "word_count": 781,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-03.mp3",
+    "hook": "Tankers hit mines in Hormuz, AI threatens encryption as Bitcoin slides, and Bad Bunny tops Spotify Wrapped again.",
+    "summary": "霍尔木兹海峡多艘油轮触雷起火、油价应声上涨，美国警告人工智能威胁加密技术、比特币一天暴跌约百分之十四，Spotify 年度总结里坏痞兔第五次登顶全球播放量第一。",
+    "topics": [
+      {
+        "name": "霍尔木兹遇袭",
+        "start": 2,
+        "end": 9
+      },
+      {
+        "name": "比特币大跌",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "name": "坏痞兔五连冠",
+        "start": 18,
+        "end": 25
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "sea mine",
+        "水雷"
+      ],
+      [
+        "slip out",
+        "悄悄溜走；溜出去"
+      ],
+      [
+        "sound the alarm",
+        "拉响警报；发出警告"
+      ],
+      [
+        "encryption",
+        "加密；密码技术"
+      ],
+      [
+        "quantum computer",
+        "量子计算机"
+      ],
+      [
+        "doom and gloom",
+        "悲观沮丧；一片愁云惨雾"
+      ],
+      [
+        "top the charts",
+        "登顶排行榜"
+      ],
+      [
+        "Strait of Hormuz",
+        "霍尔木兹海峡"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, friends, and welcome back to the Water Cooler. Happy Thursday. It is December third, and we have three big stories for you today."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And I am Jordan. We start with a tense morning in the Middle East, then a warning about the codes that protect your money, and we finish with some music news that is a lot more fun."
+      },
+      {
+        "speaker": "Alex",
+        "text": "First up, the Strait of Hormuz, the narrow waterway between Iran and Oman where a huge share of the world's oil passes through."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Iran's Revolutionary Guards said on Thursday that an oil tanker exploded and caught fire after hitting a sea mine, while it was trying to leave the strait by a southern route that Iran calls unauthorized."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The Guards said the tanker was trying to slip out quietly, with American military planes flying overhead. They did not name the ship, and they gave no details about the crew."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And this is not the only one. Iran says several tankers have hit mines since Tuesday, though those claims have not been independently verified."
+      },
+      {
+        "speaker": "Alex",
+        "text": "What we do know is that Britain's maritime trade office confirmed a separate attack on a gas carrier in the strait, and the crew there is safe."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Oil prices jumped on the news. Brent crude rose almost five percent on Tuesday, closing near ninety five dollars a barrel."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Japan is already thinking ahead. Its parliament just passed a law on Wednesday to help Japanese companies buy oil through routes that skip the strait altogether."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "So here is your line for today. Did you hear about the tankers in the Strait of Hormuz? Oil prices jumped again."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Completely different worry, but also about things blowing up, this time in the digital world. Your passwords, your bank account, your crypto wallet, they all run on encryption, and Washington just sounded the alarm."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The National Security Agency told companies and government agencies to speed up the switch to new kinds of encryption that even a quantum computer cannot crack."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The warning came after companies found weak spots in the encryption we all use every day. Anthropic and other tech giants backed the call in a joint statement."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the timing is wild. Just on Tuesday, we told you Anthropic's own unreleased models found flaws in the new quantum proof codes. Now the government is saying, hurry up anyway."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The market heard it loud and clear. Bitcoin fell about fourteen percent in one day, down to around fifty two thousand dollars, its lowest level of the year."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Meanwhile, the stocks that sell cyber protection shot up. Cloudflare jumped about twelve percent before the market opened, and Palo Alto Networks rose about ten percent."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And over in Washington, Nvidia chief Jensen Huang testifies in public today, after a long closed door session with lawmakers earlier this week. Everyone wants to know what he will say about A I chips and China."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "So if someone at work mentions crypto today, try this one. So apparently A I can now crack the codes that protect our money, and Bitcoin is feeling it."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Okay, enough doom and gloom. Let us end on something fun, because Spotify Wrapped is here, and everyone is sharing their year in music."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The big winner, again, is Bad Bunny. Spotify says he is the most streamed artist in the world for a fifth time, the first artist ever to do it five times."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "He pulled in more than nineteen point five billion streams this year, and here is the crazy part, he did not even release a new album this year."
+      },
+      {
+        "speaker": "Alex",
+        "text": "His album from January of twenty twenty five is still the most streamed album on the planet, with more than five billion streams in twenty twenty six alone."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Drake came in second around the world, and Taylor Swift third. But in the United States, Drake took the top spot, with Taylor Swift second."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And the top song in the world is End of Beginning by Djo. If you have not heard it, you have probably heard it without knowing it."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Spotify added two new toys this year. Audio twin matches you with a stranger who listens to the same stuff, and sound status tells you if you are sonically single, married, or in an open relationship."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So here is your line for the group chat. Did you check your Spotify Wrapped yet? Bad Bunny did it again, without even dropping a new album."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is our show for today. Tankers in the strait, a warning about the codes that guard your money, and Bad Bunny on top of the music world again."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Have a great Thursday, everyone. Go out there and steal some small talk."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "See you tomorrow."
+      }
+    ]
   }
 ]
