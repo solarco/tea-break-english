@@ -11500,5 +11500,179 @@
         "text": "See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "茶水间英文 - 12月4日 | 特斯拉年会、魔方机器人、海鹰四分卫",
+    "word_count": 823,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-04.mp3",
+    "hook": "Tesla's merger fizzles, a robot cracks the cube in a blink, and the Seahawks lose their safety net.",
+    "summary": "特斯拉股东大会上 SpaceX 合并仍无下文，但马斯克放话未来机器人可能占公司收入的八成；西雅图海鹰队替补四分卫可能赛季报销，周一夜赛只能靠达诺德扛大旗；而在日本，三菱电机的一台机器人仅用 0.081 秒就还原了魔方，刷新吉尼斯世界纪录。",
+    "topics": [
+      {
+        "name": "特斯拉年会",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "name": "海鹰四分卫",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "name": "魔方机器人",
+        "start": 19,
+        "end": 24
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "side hustle",
+        "副业；顺带做的事"
+      ],
+      [
+        "safety net",
+        "安全网；后路；保障"
+      ],
+      [
+        "chew on",
+        "琢磨；慢慢消化"
+      ],
+      [
+        "flat",
+        "（股价）横盘；几乎没涨没跌"
+      ],
+      [
+        "in the long run",
+        "从长远来看"
+      ],
+      [
+        "blink of an eye",
+        "眨眼之间；转瞬即逝"
+      ],
+      [
+        "under pressure",
+        "承受压力"
+      ],
+      [
+        "reach an agreement",
+        "达成协议"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "It is Friday, December fourth. Welcome back to the watercooler, your five minute warm up for a weekend of small talk. I am Alex."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And I am Jordan. We have a big one today, so let us jump right in."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Tesla held its big annual meeting yesterday in Austin, Texas, and the one thing everyone wanted to hear about did not happen."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The SpaceX merger. After weeks of rumors, board chair Robyn Denholm told investors they are making progress, but they have not reached an agreement yet, and they cannot promise one."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The word on the street is that both sides want to settle the terms before Christmas, so this story is far from over. But for now, no deal, no date, no details."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Musk still gave the crowd plenty to chew on. He said the Optimus humanoid robot should reach large scale production in the last three months of twenty twenty seven, and people could have one at home in about a year."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And he went even bigger. He said that in the long run, robots could bring in eighty percent of Tesla money, with the driverless Cybercab at about fifteen percent, and everything else, all the cars included, at just five percent."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The cars are not standing still either. Musk said self driving with no human watching should work across the whole country next year, and worldwide the year after that. The little steering wheel free Cybercab starts giving rides in Miami on December tenth."
+      },
+      {
+        "speaker": "Alex",
+        "text": "He also confirmed Tesla has stopped making the Model S and the Model X, while the Tesla Semi truck has started production. So the future is robots and robot taxis, and the old flagship cars are history."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The market did not know what to make of it all. The stock ended Thursday almost flat, around four hundred twenty five dollars, and it slipped a bit on Friday morning."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So here is your line for the office today. So apparently Tesla says robots will be eighty percent of its business one day, and the cars are just the side hustle."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Okay, from robots to real humans under pressure, because the Seattle Seahawks are heading into Monday night with a quarterback problem, and it is not the one you think."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Backup Drew Lock is probably done for the season. His elbow injury could need surgery, and the coach says there is only a small chance he comes back this year."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That hurts, because Lock was three and zero as a starter this season, with seven touchdowns and no interceptions. He was the safety net, and now the net is gone."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Which leaves Sam Darnold, and he has had a rough ride. Twelve touchdowns, eleven interceptions, and he was sacked twenty six times, including nine times in the loss to San Francisco last Sunday."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "They signed veteran Nick Mullens off the Jacksonville practice squad, and second year man Jalen Milroe is now the backup. But on Monday night, it is Darnold or bust."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Monday night they host the Dallas Cowboys, and both teams are fighting for their playoff lives. The Seahawks are at six wins and five losses, and they are the defending Super Bowl champions, which makes this wobble even wilder."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "One bright spot. Jaxon Smith-Njigba leads the whole league with one thousand three hundred forty five receiving yards, so Darnold has at least one superstar to throw to."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone mentions football today, try this one. Did you hear about the Seahawks? Their backup quarterback is done for the year, so now it is all on Sam Darnold."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Completely different vibe now, because this next one is pure fun. A robot in Japan just solved a Rubik's Cube in eighty one thousandths of a second. That is faster than the blink of an eye."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Mitsubishi Electric built it, and Guinness World Records handed them the certificate on November twenty sixth. It beat the old record of just over a tenth of a second, set last year by students at Purdue University."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The secret is speed you cannot even see. It can spin one side of the cube ninety degrees in four thousandths of a second, faster than your eyes can follow."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The fastest humans in the world need more than three seconds, so this machine is roughly forty times faster."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It goes on show at a big tech expo in Tokyo on December ninth. Bring popcorn, because the whole show lasts less than a tenth of a second."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So here is your line for the group chat. So apparently a robot in Japan just solved a Rubik's Cube faster than you can blink, and now I feel slow just holding one."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is our show for today. A merger that is not a merger yet, a quarterback with no safety net, and a robot that makes us all look slow."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Have a great Friday, everyone. Go out there and steal some small talk."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "See you tomorrow."
+      }
+    ]
   }
 ]
