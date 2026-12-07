@@ -12025,30 +12025,46 @@
   },
   {
     "date": "2026-12-07",
-    "title": "茶水间英文 - 12月7日 | 友军误击、苹果AI商店、曼城裁决公布",
-    "word_count": 808,
+    "title": "茶水间英文 - 12月7日 | 华人厨师遇害、友军误击、曼城裁决公布",
+    "word_count": 806,
     "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-07.mp3",
-    "hook": "Friendly fire over Hormuz, Apple's agent store, and a 958-page Man City verdict",
-    "summary": "美伊战争周末出现离奇转折：美军承认霍尔木兹海峡坠毁的 F-16 很可能是被友军误击，胡塞无人机击中利雅得地标费萨里亚塔；苹果考虑为 AI 助手开应用商店，英超公布 958 页曼城财务案裁决，114 项指控成立但罚单未开。",
+    "hook": "A chef's death shakes New York, a jet falls to friendly fire, and City's 958-page verdict lands",
+    "summary": "纽约华人厨师梁杰财在地铁上遭围殴九天后不幸去世，数千人游行过布鲁克林大桥为他讨公道。",
     "topics": [
       {
-        "name": "友军误击",
+        "name": "华人厨师遇害",
         "start": 2,
-        "end": 7
+        "end": 8
       },
       {
-        "name": "苹果AI商店",
-        "start": 8,
-        "end": 16
+        "name": "友军误击",
+        "start": 9,
+        "end": 14
       },
       {
         "name": "曼城裁决公布",
-        "start": 17,
-        "end": 24
+        "start": 15,
+        "end": 22
       }
     ],
     "quickq": null,
     "vocab": [
+      [
+        "demand justice",
+        "讨公道；要求伸张正义"
+      ],
+      [
+        "fundraiser",
+        "募捐活动"
+      ],
+      [
+        "homicide",
+        "他杀；凶杀"
+      ],
+      [
+        "second-degree murder",
+        "二级谋杀"
+      ],
       [
         "friendly fire",
         "友军误击；己方误伤"
@@ -12058,24 +12074,8 @@
         "对峙；僵局"
       ],
       [
-        "at stake",
-        "危在旦夕；岌岌可危"
-      ],
-      [
-        "dip one's toe into",
-        "试水；小试牛刀"
-      ],
-      [
-        "lay the groundwork",
-        "打基础；铺路"
-      ],
-      [
         "plot twist",
         "剧情反转；出人意料的转折"
-      ],
-      [
-        "appeal",
-        "上诉；申诉"
       ],
       [
         "kicker",
@@ -12093,63 +12093,55 @@
       },
       {
         "speaker": "Alex",
-        "text": "Let us start with the biggest story of the moment. The war between the United States and Iran took another strange turn over the weekend."
+        "text": "Let us start with a story that has hit close to home for a lot of people, especially in the Chinese community. A forty two year old Chinese chef in New York died on Friday, nine days after he was beaten on a subway train in Brooklyn."
       },
       {
         "speaker": "Jordan",
+        "text": "His name is Liang Jie Cai, and he was known as Jacky. He was riding home after an eleven hour shift at a restaurant on the night before Thanksgiving, when three teenagers attacked him on a D train."
+      },
+      {
+        "speaker": "Alex",
+        "text": "They followed him onto the platform at Fort Hamilton Parkway station and kept hitting him until he lost consciousness. He suffered a fractured skull and bleeding in his brain, and he was paralyzed."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Three minors have been arrested, aged twelve, fifteen, and seventeen. Prosecutors are seeking a second degree murder charge against the seventeen year old, and the youngest, who was twelve at the time, is due back in family court today."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The medical examiner has ruled his death a homicide. On Saturday, thousands of people marched across the Brooklyn Bridge to demand justice for him. A fundraiser for his family has raised more than three point eight million dollars."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "His family has decided to donate his organs, so he can keep helping other people. And today, China's foreign ministry called on the United States to severely punish the attackers, while President Trump agreed to grant visas so his family in China can come to New York."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone says, did you hear about the Chinese chef who was killed on the New York subway, you will know exactly what they mean."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the news does not get lighter from there. The war between the United States and Iran took another strange turn over the weekend."
+      },
+      {
+        "speaker": "Alex",
         "text": "Right. On Friday, an American F sixteen fighter jet went down near the Strait of Hormuz. Then on Sunday, American Central Command said its early findings point to friendly fire. The jet was most likely brought down by incorrect targeting from another American aircraft."
       },
       {
-        "speaker": "Alex",
+        "speaker": "Jordan",
         "text": "The pilot ejected safely and was picked up by an unmanned rescue boat, so nobody was killed. But the strait is already the center of a tense standoff over oil tankers and shipping."
       },
       {
-        "speaker": "Jordan",
+        "speaker": "Alex",
         "text": "And then on Sunday, a Houthi drone hit a famous office tower in Riyadh, the capital of Saudi Arabia. The Houthis had threatened the tower just one day earlier. Saudi officials say the damage was limited and nobody was hurt."
       },
       {
-        "speaker": "Alex",
+        "speaker": "Jordan",
         "text": "Meanwhile, the Saudi led coalition says it has launched what it calls a decisive military response. President Trump called the Republican midterm losses a small price to pay for the war with Iran."
       },
       {
-        "speaker": "Jordan",
+        "speaker": "Alex",
         "text": "So if someone at work says, did you hear about the jet that went down near Hormuz, you will know exactly what they mean."
-      },
-      {
-        "speaker": "Alex",
-        "text": "Now, from war rooms to boardrooms, Apple is thinking about opening an App Store for A I agents."
-      },
-      {
-        "speaker": "Jordan",
-        "text": "Wait, an App Store for little helpers that do things for you? Tell me more."
-      },
-      {
-        "speaker": "Alex",
-        "text": "This comes from Mark Gurman at Bloomberg. He says Apple has been talking internally about a store where every app comes with its own A I helper. You download a food app, and its agent comes along for the ride."
-      },
-      {
-        "speaker": "Jordan",
-        "text": "So instead of opening ten apps and tapping around yourself, the agent just handles the boring parts for you."
-      },
-      {
-        "speaker": "Alex",
-        "text": "Exactly. And here is the twist. Gurman says Apple is moving slowly because the stakes are enormous. The App Store brings in more than twenty billion dollars a year, and Apple also gets around twenty billion a year from Google to stay the default search engine. If agents replace apps, a lot of that money is suddenly at risk."
-      },
-      {
-        "speaker": "Jordan",
-        "text": "So Apple wants to keep the app world alive while dipping one toe into the agent world. But Gurman thinks that is not thinking big enough, and Apple software chief Craig Federighi has pushed back on rebuilding the whole iPhone around agents."
-      },
-      {
-        "speaker": "Alex",
-        "text": "Apple has already started laying the groundwork. Developers can now teach Siri new tricks through App Intents, and those should reach the App Store in spring twenty twenty seven. But Apple's own full agent is not expected until late twenty twenty seven."
-      },
-      {
-        "speaker": "Jordan",
-        "text": "Meanwhile Google and Meta are already shipping their own agents, so the clock is ticking."
-      },
-      {
-        "speaker": "Alex",
-        "text": "My line for this one is simple. So apparently Apple might open an App Store for A I agents."
       },
       {
         "speaker": "Jordan",
