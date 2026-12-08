@@ -7302,6 +7302,18 @@
         "speaker": "Lina",
         "text": "See you next time! Keep listening and keep learning!"
       }
+    ],
+    "photos": [
+      {
+        "story": "猫咪快递奇遇",
+        "url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150720944-1.jpg",
+        "credit": "Photo: Khloe's Kat Project / NY Post"
+      },
+      {
+        "story": "橡皮筋巨球",
+        "url": "https://s3.amazonaws.com/yomzansi.com/wp-content/uploads/2026/12/07151339/yomzansi-chicken-licken-rubber-band-ball-guinness-world-records-01.jpg",
+        "credit": "Photo: Yomzansi / Chicken Licken"
+      }
     ]
   }
 ]
