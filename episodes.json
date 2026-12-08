@@ -12184,5 +12184,183 @@
         "text": "See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "茶水间英文 - 12月8日 | 特斯拉联姻告吹、伊朗愿开海峡、海鹰大胜牛仔",
+    "word_count": 794,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-08.mp3",
+    "hook": "Tesla and SpaceX call off the biggest merger ever, Iran offers to reopen Hormuz, and the Seahawks crush the Cowboys.",
+    "summary": "特斯拉和 SpaceX 因估值谈不拢叫停史上最大合并案，伊朗表示两天内可以重开霍尔木兹海峡，海鹰队在周一夜赛中大胜牛仔队。",
+    "topics": [
+      {
+        "name": "特斯拉联姻告吹",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "name": "伊朗愿开海峡",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "name": "海鹰大胜牛仔",
+        "start": 19,
+        "end": 26
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "call off",
+        "取消；叫停"
+      ],
+      [
+        "valuation",
+        "估值"
+      ],
+      [
+        "premium",
+        "溢价；额外加价"
+      ],
+      [
+        "fall apart",
+        "告吹；散架"
+      ],
+      [
+        "standoff",
+        "对峙；僵局"
+      ],
+      [
+        "blink first",
+        "先眨眼；先让步"
+      ],
+      [
+        "rout",
+        "大胜；横扫"
+      ],
+      [
+        "wild card",
+        "外卡（季后赛名额）"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, and welcome back to Watercooler Chat. It is Tuesday, December eighth, and we have three big stories to get your Tuesday started."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And what a Monday it was. The biggest business story of the year just fell apart before lunch."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Let us start there. Tesla and SpaceX have called off their merger talks. On Monday morning, both companies said in regulatory filings that they could not agree on the terms, including valuation, so the discussions are over."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "This was supposed to be the biggest merger in history. Two companies led by Elon Musk, worth well over three trillion dollars combined, joining forces to build an artificial intelligence powerhouse."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And then it came to a screeching halt. The problem was the price tag. Tesla shareholders would have needed a premium of around twenty percent or more to vote yes, and analysts said Tesla would have to be valued above four hundred and seventy five dollars a share."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Musk controls around eighty percent of the voting power at SpaceX, but only about twenty percent of Tesla. So more than half of Tesla shareholders would have had to approve the deal, and that was always a high hurdle."
+      },
+      {
+        "speaker": "Alex",
+        "text": "There was another headache too. SpaceX has big defense contracts with the United States government, so a merger might have forced Tesla to sell its operations in China."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Investors did not take it well. Tesla shares fell ten percent on Monday to three hundred and sixty eight dollars and twelve cents, wiping out around one hundred and eighty billion dollars in market value."
+      },
+      {
+        "speaker": "Alex",
+        "text": "SpaceX fell about three percent as well, to one hundred and twenty eight dollars and twenty cents, below its June listing price of one hundred and thirty five dollars."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "For now, though, the two companies are going their separate ways."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone at work says, did you hear Tesla and SpaceX called off the merger, you will know exactly what they mean."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Oh, and speaking of things that fell apart, the war between the United States and Iran took a few strange turns on Monday."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Right. First, the conservative commentator Tucker Carlson released an interview with Iranian Foreign Minister Abbas Araghchi. Araghchi said the main problem right now is confidence and trust between the two countries."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And Iran made an offer. Araghchi said Iran could reopen the Strait of Hormuz within two days if Washington meets its demands. He said the ball is in America's court."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Meanwhile, Vice President J D Vance said on Monday that major combat operations against Iran are not justified at the moment. President Trump said the United States does not need to deal with Iran anymore, and that Tehran is at the end of the road."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "But the fighting has not stopped. Over the weekend, Houthi rebels hit a famous office tower in Riyadh and a power plant on an island in the Red Sea. On Monday, Saudi airstrikes in Yemen killed nine people."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And Iran's nuclear chief said the supreme leader has not authorized any new nuclear talks with the United States. So the oil blockade continues, and the strait stays at the center of everything."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It is a standoff, plain and simple. Both sides are waiting for the other one to blink first."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone says, did you hear Iran offered to reopen the Strait of Hormuz, you will know exactly what they mean."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "All right, let us end on a happier note, because Monday night was a very good night in Seattle."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The Seahawks are back. The reigning Super Bowl champions beat the Dallas Cowboys thirty six to ten on Monday Night Football at Lumen Field."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It was a rout. Seattle scored on its first five possessions and led thirty to ten at halftime."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Running back Zach Charbonnet was the star. He carried the ball twenty three times for one hundred and eleven yards and two touchdowns. The team ran for two hundred and eight yards in total."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And the defense was just as good. Dak Prescott threw two interceptions, and the Cowboys committed seven offside penalties in the first half alone, the most in a half this century."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The win moves Seattle to seven wins and five losses, right in the thick of the wild card race. Dallas falls to five and eight, and its playoff hopes are basically gone."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Even former Cowboys star Dez Bryant said it is time for Jerry Jones to tear it all down and start over."
+      },
+      {
+        "speaker": "Alex",
+        "text": "My line for this one is easy. Did you see the Seahawks crush the Cowboys thirty six to ten on Monday night? What a game."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is it for today. Three stories, three lines to steal. Go and try one on a friend, and see where the conversation goes."
+      },
+      {
+        "speaker": "Alex",
+        "text": "See you tomorrow."
+      }
+    ]
   }
 ]
