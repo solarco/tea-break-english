@@ -7315,5 +7315,225 @@
         "credit": "Photo: Yomzansi / Chicken Licken"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "小小英文新鲜事 - 1210 | 十岁女孩捉流星、迅猛龙变四种、小袋鼠坐船",
+    "word_count": 525,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-10.mp3",
+    "stories": [
+      "十岁女孩捉流星",
+      "迅猛龙变四种",
+      "小袋鼠坐船"
+    ],
+    "word_of_day": [
+      "meteor",
+      "流星"
+    ],
+    "ending_game": "谜语：我会跳，宝宝住在口袋里，很久很久以前全家还坐船过大海，我是谁？",
+    "vocab": [
+      {
+        "en": "meteor",
+        "zh": "流星",
+        "def": "A meteor is a rock from space that burns bright as it falls through the sky.",
+        "ex_en": "Look! A meteor is falling!",
+        "ex_zh": "看！一颗流星划过！"
+      },
+      {
+        "en": "cluster",
+        "zh": "一群；一簇",
+        "def": "A cluster is a group of things close together.",
+        "ex_en": "Six meteors flew together in a cluster!",
+        "ex_zh": "六颗流星聚成一簇一起飞！"
+      },
+      {
+        "en": "fossil",
+        "zh": "化石",
+        "def": "A fossil is an old bone or rock that shows us animals from long ago.",
+        "ex_en": "Scientists found Velociraptor fossils in the desert!",
+        "ex_zh": "科学家在沙漠里找到了迅猛龙化石！"
+      },
+      {
+        "en": "voyage",
+        "zh": "航行；旅行",
+        "def": "A voyage is a long trip, often by boat.",
+        "ex_en": "The wallabies took a long voyage across the sea!",
+        "ex_zh": "小袋鼠们坐船进行了一次漫长的海上旅行！"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Mia",
+        "text": "Hi friends! It is Thursday, December tenth, and I am Mia!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "And I am Lina! Today: a girl who caught falling stars, a dinosaur that turned into four, and wallabies on a boat!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Three amazing stories! Let us jump right in!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number one! A girl in Tokyo found something super rare in the sky!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Oh, this one made me smile! Marina is ten years old! For her summer homework, she watched videos of the night sky!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Homework about stars? That sounds fun!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "You caught that! In a video from a big telescope, she saw six falling stars all at once!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Six at the same time? Wow!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Exactly! They flew together in the same direction! Scientists call it a meteor cluster!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "A meteor cluster! Like a team of falling stars!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha ha, yes! A team of stars! And a ten year old girl found it first!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number two! One dinosaur became four dinosaurs!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ooh, this one is wild! Scientists looked at old dinosaur bones from the desert in Mongolia!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Dinosaur bones! Was it a big scary one?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "It was Velociraptor, the fast one with sharp claws!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Raaar! I know that one!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "For a hundred years, everyone thought those bones were one kind of dinosaur! But now scientists say, no way! They are four different kinds!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Four? So one dinosaur turned into four dinosaurs?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Brilliant! The bones looked almost the same, but tiny details showed they were different!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Like twins who are not really twins!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "You said it just right! One name became four!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number three! Wallabies took a boat trip a super long time ago!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Oh, I love this one! A wallaby is like a tiny kangaroo! It hops, and it carries its baby in a pocket!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "A pocket baby! Can I have a pocket baby?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha ha, you always surprise me! Forty two thousand years ago, people put wallabies on boats and sailed across the sea!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Wallabies on a boat? Did they wear little life jackets?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha! Maybe! They sailed more than one hundred kilometers to a small island in Indonesia!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "That is so far! But why take wallabies on a boat?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Wow, your brain works fast! People wanted wallabies to live on the island, so they could find food there later! And the bones are still there today!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "So wallabies were the very first animal boat passengers!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "What a smart catch! Twenty thousand years earlier than anyone thought!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "That is a lot of hopping!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "And now, our Word of the day!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Today's word is meteor! A meteor is a rock from space that burns bright as it falls! We also call it a falling star! Say it with us, friends! Meteor!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Meteor! Like the six falling stars Marina found!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Say it again! Meteor!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "METEOR!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Riddle time!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "I hop, I carry my baby in a pocket, and long, long ago, my family took a boat trip across the sea! What am I?"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Hmm! A pocket baby that hops... A wallaby! It is a wallaby!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "That is right! It is a wallaby! You are a riddle star!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "That is all for today, friends!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "See you next time! Keep looking up and keep wondering!"
+      }
+    ]
   }
 ]
