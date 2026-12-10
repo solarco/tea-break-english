@@ -7319,7 +7319,7 @@
   {
     "date": "2026-12-10",
     "title": "小小英文新鲜事 - 1210 | 十岁女孩捉流星、迅猛龙变四种、小袋鼠坐船",
-    "word_count": 525,
+    "word_count": 527,
     "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-10.mp3",
     "stories": [
       "十岁女孩捉流星",
@@ -7327,38 +7327,38 @@
       "小袋鼠坐船"
     ],
     "word_of_day": [
-      "meteor",
-      "流星"
+      "pocket",
+      "口袋"
     ],
     "ending_game": "谜语：我会跳，宝宝住在口袋里，很久很久以前全家还坐船过大海，我是谁？",
     "vocab": [
       {
-        "en": "meteor",
-        "zh": "流星",
-        "def": "A meteor is a rock from space that burns bright as it falls through the sky.",
-        "ex_en": "Look! A meteor is falling!",
-        "ex_zh": "看！一颗流星划过！"
+        "en": "pocket",
+        "zh": "口袋",
+        "def": "A pocket is a little bag on your clothes where you keep small things.",
+        "ex_en": "A wallaby carries its baby in a pocket!",
+        "ex_zh": "小袋鼠把宝宝装在口袋里！"
       },
       {
-        "en": "cluster",
-        "zh": "一群；一簇",
-        "def": "A cluster is a group of things close together.",
-        "ex_en": "Six meteors flew together in a cluster!",
-        "ex_zh": "六颗流星聚成一簇一起飞！"
+        "en": "wallaby",
+        "zh": "小袋鼠",
+        "def": "A wallaby is a small animal like a tiny kangaroo.",
+        "ex_en": "Wallabies hop and carry their babies in a pocket!",
+        "ex_zh": "小袋鼠会跳，宝宝就装在口袋里！"
       },
       {
-        "en": "telescope",
-        "zh": "望远镜",
-        "def": "A telescope is a tool that helps you see faraway things in the sky.",
-        "ex_en": "Look at the stars through a telescope!",
-        "ex_zh": "用望远镜看星星吧！"
+        "en": "desert",
+        "zh": "沙漠",
+        "def": "A desert is a very dry place with lots of sand.",
+        "ex_en": "Scientists found Velociraptor fossils in the desert!",
+        "ex_zh": "科学家在沙漠里找到了迅猛龙化石！"
       },
       {
-        "en": "voyage",
-        "zh": "航行；旅行",
-        "def": "A voyage is a long trip, often by boat.",
-        "ex_en": "The wallabies took a long voyage across the sea!",
-        "ex_zh": "小袋鼠们坐船进行了一次漫长的海上旅行！"
+        "en": "claws",
+        "zh": "爪子",
+        "def": "Claws are the sharp nails on an animal's feet.",
+        "ex_en": "Velociraptor is fast and has sharp claws!",
+        "ex_zh": "迅猛龙跑得快，爪子尖尖的！"
       }
     ],
     "turns": [
@@ -7496,19 +7496,19 @@
       },
       {
         "speaker": "Mia",
-        "text": "Today's word is meteor! A meteor is a rock from space that burns bright as it falls! We also call it a falling star! Say it with us, friends! Meteor!"
+        "text": "Today's word is pocket! A pocket is a little bag on your clothes, and you keep small things in it! A wallaby carries its baby in a pocket! Say it with us, friends! Pocket!"
       },
       {
         "speaker": "Lina",
-        "text": "Meteor! Like the six falling stars Marina found!"
+        "text": "Pocket! Like the wallaby's pocket baby!"
       },
       {
         "speaker": "Mia",
-        "text": "Say it again! Meteor!"
+        "text": "Say it again! Pocket!"
       },
       {
         "speaker": "Lina",
-        "text": "METEOR!"
+        "text": "POCKET!"
       },
       {
         "speaker": "Mia",
