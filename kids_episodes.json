@@ -7534,6 +7534,23 @@
         "speaker": "Lina",
         "text": "See you next time! Keep looking up and keep wondering!"
       }
+    ],
+    "photos": [
+      {
+        "story": "十岁女孩捉流星",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Perseid_Meteor_Shower_%28NHQ202108110001%29.jpg/960px-Perseid_Meteor_Shower_%28NHQ202108110001%29.jpg",
+        "credit": "Photo: NASA / Bill Ingalls — a meteor during the Perseid shower (related photo, not Marina's actual cluster)"
+      },
+      {
+        "story": "迅猛龙变四种",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Velociraptor_AMNH_6515_holotype.jpg/960px-Velociraptor_AMNH_6515_holotype.jpg",
+        "credit": "Photo: Bindellini et al., Italian Journal of Geosciences 2025 (CC BY) — the Velociraptor holotype skull and claw"
+      },
+      {
+        "story": "小袋鼠坐船",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Agile_wallabies_%28Notamacropus_agilis%29_male_and_juvenile_Fogg_Dam.jpg/960px-Agile_wallabies_%28Notamacropus_agilis%29_male_and_juvenile_Fogg_Dam.jpg",
+        "credit": "Photo: Charles J. Sharp (CC BY-SA 4.0) — agile wallabies, the same species in the story"
+      }
     ]
   }
 ]
