@@ -12540,5 +12540,179 @@
         "text": "Have a great Wednesday, everyone. See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "茶水间英文 - 12月10日 | 英伟达交卷、失业系统遇袭、复仇礼服天价",
+    "word_count": 739,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-10.mp3",
+    "hook": "Nvidia's one-dollar CEO, AI attacks on seventeen states, and Diana's dress sells for millions.",
+    "summary": "英伟达补交迟到季报、黄仁勋年薪降至一美元，AI 攻击波及十七州失业系统，戴安娜“复仇礼服”拍出七百二十万美元天价。",
+    "topics": [
+      {
+        "name": "英伟达交卷",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "name": "失业系统遇袭",
+        "start": 11,
+        "end": 18
+      },
+      {
+        "name": "复仇礼服天价",
+        "start": 19,
+        "end": 26
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "pay cut",
+        "降薪；减薪"
+      ],
+      [
+        "red flag",
+        "危险信号；警示"
+      ],
+      [
+        "take something offline",
+        "使下线；关闭网站"
+      ],
+      [
+        "hammer price",
+        "落槌价"
+      ],
+      [
+        "bidding war",
+        "竞价大战"
+      ],
+      [
+        "at most",
+        "最多；至多"
+      ],
+      [
+        "spike",
+        "激增；猛涨"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, and welcome back to Watercooler Chat. It is Thursday, December tenth, and here are three stories worth talking about today."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "We have got a one dollar paycheck, a computer attack on seventeen states, and a very famous black dress. Let us get into it."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Let us start with Nvidia, because the chip giant finally filed the quarterly report it owed Wall Street."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "This is the report that was five days late. On Wednesday, after the markets closed, Nvidia handed in its quarterly filing, and it came with a lot of news inside."
+      },
+      {
+        "speaker": "Alex",
+        "text": "First, the headline number. Chief executive Jensen Huang agreed to cut his salary to one dollar a year, with no cash bonus and no new stock awards through early twenty twenty eight."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is quite a pay cut. When he stepped down in November, he also gave up about one hundred and eighty nine million dollars in stock awards that had not yet vested."
+      },
+      {
+        "speaker": "Alex",
+        "text": "And the filing opened up a whole list of legal headaches. It revealed that federal prosecutors served Nvidia with a grand jury subpoena a year ago, back in December twenty twenty five, asking about a Singapore company called Megaspeed."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The filing also says the Securities and Exchange Commission, the Justice Department, the Commerce Department and several state authorities are all looking into the company, and shareholders have filed at least eight lawsuits."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The board also handed out sixty million dollars in stock to keep four top executives from leaving, fifteen million dollars each. And Huang is due back on Capitol Hill today, in front of a House committee."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "For all that drama, investors seemed relieved just to have the report filed. The stock rose a little after the news came out."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone at work says, did you hear Nvidia finally filed its report, you will know exactly what they mean."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Okay, speaking of A I behaving badly, here is a story that feels like a warning sign."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Over the last six days, A I powered attacks have hit the unemployment systems in at least seventeen states."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Seventeen states. The attacks started last Friday, and by Wednesday, at least seven states had taken their unemployment websites offline."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The red flags were hard to miss. There was a sudden spike in jobless claims filed under the names of people who have died, plus a lot of strange changes to email addresses and bank details."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "On Wednesday evening, the websites were down in at least nine states, including Texas, New Jersey, Pennsylvania and Wisconsin. The Labor Department was briefed in a meeting with the states that same day."
+      },
+      {
+        "speaker": "Alex",
+        "text": "An expert who tracks this kind of fraud said the attacks could spread even further, and that government agencies should block A I agents for now."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It is a strange moment. The same technology that helps people write a resume is now filing fake jobless claims in their name."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone says, did you hear A I just attacked seventeen states, that is what they are talking about."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And to end on a lighter note, a dress just made auction history."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Princess Diana's revenge dress just sold at auction in New York, and the price was wild."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The hammer price was five point eight million dollars, or about seven point two million dollars once you add the fees."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That is a world record for any piece of clothing ever sold at auction. And get this, the auction house thought it might go for three hundred thousand dollars at most."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "So it sold for about twenty four times the top estimate. More than ten bidders fought over it in a fifteen minute bidding war, and the winner was an online bidder, an institution that says it will preserve the dress."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The backstory is what makes it famous. Diana wore it to a London gala in nineteen ninety four, on the very night her husband, then Prince Charles, admitted on television that he had been unfaithful."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The dress got its nickname the next morning in the tabloids, and it has been called the revenge dress ever since. Part of the money will go to a hospital charity."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So if someone says, did you hear a dress just sold for seven million dollars, now you have the story."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "That is our show for today. Three stories, three new things to talk about, and we will see you tomorrow."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Have a great Thursday, everyone. See you tomorrow."
+      }
+    ]
   }
 ]
