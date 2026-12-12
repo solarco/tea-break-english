@@ -7552,5 +7552,221 @@
         "credit": "Photo: Charles J. Sharp (CC BY-SA 4.0) — agile wallabies, the same species in the story"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "小小英文新鲜事 - 1212 | 感恩积木塔、水星双飞船、玛雅古饼铛",
+    "word_count": 449,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-12.mp3",
+    "stories": [
+      "感恩积木塔",
+      "水星双飞船",
+      "玛雅古饼铛"
+    ],
+    "word_of_day": [
+      "gratitude",
+      "感恩"
+    ],
+    "ending_game": "小挑战：用五块积木、书或杯子搭一座小塔，每一层说一句谢谢，再教一个人 gratitude 这个词！",
+    "vocab": [
+      {
+        "en": "gratitude",
+        "zh": "感恩",
+        "def": "Gratitude is a happy thank you feeling in your heart.",
+        "ex_en": "The tower is full of gratitude!",
+        "ex_zh": "这座塔里装满了感恩！"
+      },
+      {
+        "en": "spacecraft",
+        "zh": "宇宙飞船",
+        "def": "A spacecraft is a machine that travels in space.",
+        "ex_en": "Two spacecraft are circling Mercury!",
+        "ex_zh": "两艘飞船正在绕着水星转！"
+      },
+      {
+        "en": "treasure",
+        "zh": "宝藏",
+        "def": "Treasure is something very special and valuable that is hidden or found.",
+        "ex_en": "The hidden rooms held treasure!",
+        "ex_zh": "隐藏的房间里藏着宝藏！"
+      },
+      {
+        "en": "griddle",
+        "zh": "饼铛；平底煎锅",
+        "def": "A griddle is a flat pan for cooking flat food like tortillas.",
+        "ex_en": "The old griddle cooked tortillas!",
+        "ex_zh": "这个古饼铛是烙玉米饼的！"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Mia",
+        "text": "Hi friends! It is Saturday, December twelfth, and I am Mia!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "And I am Lina! Today: a thank you tower, Mercury twins, and an old tortilla pan!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "A tortilla pan? Now I am hungry and curious!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number one! Almost eight million players built one tower together!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Hold on, hold on! In Roblox, players got a free block every hour!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "And every block had a thank you message?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Yes! In six days, they added over twenty one million blocks!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Can you climb it and read them?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "You can! Players climbed up to read them!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Thank you, snacks! Thank you, Mia!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Aww, that tickled my heart! It set a world record for gratitude messages!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number two! Two spacecraft just split up at Mercury!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Now that is a plot twist! They traveled together for eight years!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Eight years? That is longer than I have been alive!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha! One came from Europe, and Mio came from Japan! They flew past Earth, Venus, and Mercury nine times in all!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Why so many planets? Were they lost?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Look at you go, detective Lina! No, each flyby slowed them down near the Sun!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Mercury is closest to the Sun, and two spacecraft circle it for the first time ever!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Twins! Do they wave at each other?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Maybe with radio signals! One studies the ground, Mio studies the space around it!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story number three! A hidden room had a tortilla pan inside!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Say that again, slower! In Guatemala, under a Maya palace, two royal rooms hid for over one thousand five hundred years!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Hidden treasure rooms?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Yes! A jade pendant, a shell necklace, and thirteen clay pots!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "But why is everyone excited about a pan?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "That is the right question to ask! This flat griddle cooked tortillas, like soft flat pancakes!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "A pancake pan in a palace? The king loved breakfast!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha ha, maybe! It looks like pans from a faraway city, a clue about a ruler from elsewhere!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "So a breakfast pan solved a history mystery?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "It is helping! Sometimes the smallest clue tells the biggest story!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "And now, our Word of the day!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "The word is gratitude! Gratitude is a happy thank you feeling in your heart! Say it with us, friends! Gratitude!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Gratitude! Like thank you, snacks!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Say it again! Gratitude!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "GRATITUDE!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Tiny challenge time!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Build a tower with five blocks, books, or cups! Say one thank you on every layer!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "One, thank you, sunshine! Two, thank you, my voice! Wait, that is me!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha! Then teach someone gratitude, and let them add layer number six!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "A gratitude tower at home! Mine will be pillows!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "That is all for today, friends!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "See you next time! Keep wondering, and keep saying thank you!"
+      }
+    ]
   }
 ]
