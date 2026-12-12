@@ -7767,6 +7767,26 @@
         "speaker": "Lina",
         "text": "See you next time! Keep wondering, and keep saying thank you!"
       }
+    ],
+    "photos": [
+      {
+        "story": "感恩积木塔",
+        "url": "https://www.guinnessworldrecords.com/news/2026/11/images/roblox_gratitude_1.jpg",
+        "credit": "Guinness World Records / Roblox",
+        "caption": "游戏里的感恩积木塔（游戏画面）：近八百万名玩家一人一块积木搭起来的。"
+      },
+      {
+        "story": "水星双飞船",
+        "url": "https://eos.org/wp-content/uploads/2026/11/bepicolombo-mercury-flyby-2025.jpg",
+        "credit": "ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO",
+        "caption": "BepiColombo 在 2025 年 1 月飞掠水星时拍的真实照片，右边能看到飞船的一部分；这次两艘飞船分开没有照片。"
+      },
+      {
+        "story": "玛雅古饼铛",
+        "url": "https://static.techno-science.net/illustrations/libre/2026/12/05/img_1390.jpg",
+        "credit": "Guatemala Ministry of Culture and Sports / Holmul Archaeological Project",
+        "caption": "考古学家在藏了 1500 多年的房间里，旁边就是那批古陶罐，饼铛也是在这里找到的。"
+      }
     ]
   }
 ]
