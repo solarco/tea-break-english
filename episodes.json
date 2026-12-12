@@ -12892,5 +12892,175 @@
         "text": "Have a great Friday, everyone. See you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "茶水间英文 - 12月12日 | 俄乌假日停火、AI熬夜干活、网红小猴离世",
+    "word_count": 773,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-12.mp3",
+    "hook": "A holiday ceasefire for Ukraine, an AI that works all night, and Japan mourns Punch the monkey.",
+    "summary": "俄乌原则上同意假日停火、三千多名战俘可能回家；OpenAI 新旗舰模型能连续工作一整天；日本网红小猴 Punch 去世，粉丝排队悼念。",
+    "topics": [
+      {
+        "name": "俄乌假日停火",
+        "start": 1,
+        "end": 8
+      },
+      {
+        "name": "AI熬夜干活",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "name": "网红小猴离世",
+        "start": 17,
+        "end": 24
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "ceasefire",
+        "停火"
+      ],
+      [
+        "prisoner swap",
+        "交换战俘"
+      ],
+      [
+        "flagship model",
+        "旗舰模型"
+      ],
+      [
+        "persistent mode",
+        "持续工作模式；不间断模式"
+      ],
+      [
+        "abandoned",
+        "被抛弃的"
+      ],
+      [
+        "stuffed animal",
+        "毛绒玩具"
+      ],
+      [
+        "come to terms with",
+        "接受现实；想通"
+      ],
+      [
+        "sensation",
+        "轰动一时的人或事"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Happy Saturday, everyone. It is December twelfth, and this is Alex, here with Jordan, ready to hand you three stories for your weekend chats."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And we are starting with the story everyone will be talking about, because after years of war, Ukraine and Russia may finally get a pause for the holidays."
+      },
+      {
+        "speaker": "Alex",
+        "text": "President Trump said on Friday that Vladimir Putin agreed to two holiday ceasefires, one from December thirty first through January second, and another from January sixth through January eighth."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Each pause would begin one minute past midnight, and a third window, December twenty fourth through the twenty sixth, is still being considered by both sides."
+      },
+      {
+        "speaker": "Alex",
+        "text": "President Zelenskyy said Ukraine supports the temporary ceasefires, so this is not just one side talking. Both capitals are at least nodding at the same idea."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The other half of the deal is huge. A prisoner swap would send three thousand four hundred and four prisoners home, one thousand seven hundred and two from each country, possibly on December fifteenth and sixteenth."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Zelenskyy called it the largest prisoner exchange of the war, and honestly, for thousands of families, that homecoming would matter more than any headline."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Still, nobody should pop the champagne yet. The announcement came on a day when Russian strikes in Ukraine were still killing people, so a promise on paper is not peace on the ground."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Exactly. It is a hopeful crack of light, not the end of the story. Here is your line for a friend. Did you hear Russia and Ukraine agreed to holiday ceasefires, and more than three thousand prisoners might go home next week?"
+      },
+      {
+        "speaker": "Jordan",
+        "text": "From a pause in a war to a machine that refuses to pause, OpenAI has a new flagship model, and this one can apparently work all night."
+      },
+      {
+        "speaker": "Alex",
+        "text": "It is called G P T six point three Astra, and it launched on Friday for ChatGPT and Codex users on paid plans, plus developers through the A P I."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The headline trick is something called persistent mode. Give it one hard problem, and it can keep working on that single task for up to twenty four hours."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Twenty four hours. I cannot even keep my houseplants alive for twenty four hours, and this thing is doing research while everyone sleeps."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It can also listen to audio and watch video directly now, instead of only reading text and looking at still images, which makes it feel a lot more like a real coworker."
+      },
+      {
+        "speaker": "Alex",
+        "text": "A coworker who never needs coffee, never checks the clock, and somehow got three times the usage allowance for many subscribers, at the same developer prices as before."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Which raises the awkward office question. If your A I assistant worked overnight, who gets the credit in the morning meeting, you or the robot?"
+      },
+      {
+        "speaker": "Alex",
+        "text": "I say take the credit, but buy the robot a nice screensaver. Your stealable line is this. Did you see the new ChatGPT model? It can watch video, listen to audio, and work on one problem for a full day."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Let us finish in Japan, with a much smaller story that somehow broke hearts all over the world this weekend."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Punch was a young Japanese macaque at a zoo near Tokyo. His mother abandoned him shortly after he was born in July of twenty twenty five, and zookeepers gave him a stuffed orangutan to cling to instead."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Photos of that tiny monkey hugging his orange stuffed animal went everywhere this year. He became an international sensation, memes and all."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Sadly, Punch died on Friday, at just one year and four months old, while being treated for a suspected intestinal infection."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "On Saturday, fans lined up before the zoo even opened, carrying flowers and apples, which were among his favorite foods. The zoo expected about double its usual weekend crowd."
+      },
+      {
+        "speaker": "Alex",
+        "text": "One visitor said she came partly to come to terms with the news, and she thanked Punch for giving her courage. That is a lot of love for one very small monkey."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It makes sense, though. Everybody has felt a little abandoned at some point, and everybody understands holding on to the one soft thing that makes the world feel safe."
+      },
+      {
+        "speaker": "Alex",
+        "text": "So here is a gentler line for today. Did you hear about Punch, the baby monkey in Japan who hugged a stuffed orangutan? He died this week, and fans are bringing him flowers and apples."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "A possible pause in a war, an A I that works through the night, and a little monkey the whole internet adopted. That is quite a Saturday."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thanks for spending part of your weekend with us, everyone. Have a good one, and we will see you tomorrow."
+      }
+    ]
   }
 ]
