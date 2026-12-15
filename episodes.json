@@ -13398,5 +13398,175 @@
     "text": "Thanks for starting your week with us. Take care of each other, and we will see you tomorrow."
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "茶水间英文 - 12月15日 | 圣诞停火敲定、AI接管电脑、日本利率新高",
+  "word_count": 726,
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-15.mp3",
+  "hook": "A Christmas ceasefire for Ukraine, ChatGPT grabs your mouse, and Japan raises rates to a 31-year high.",
+  "summary": "俄乌敲定圣诞停火、本周约三千四百人换俘，OpenAI的Skydive能边听指令边操控Mac，日本央行准备把利率升到31年新高。",
+  "topics": [
+   {
+    "name": "圣诞停火敲定",
+    "start": 2,
+    "end": 8
+   },
+   {
+    "name": "AI接管电脑",
+    "start": 9,
+    "end": 17
+   },
+   {
+    "name": "日本利率新高",
+    "start": 18,
+    "end": 24
+   }
+  ],
+  "quickq": null,
+  "vocab": [
+   [
+    "ceasefire",
+    "停火"
+   ],
+   [
+    "truce",
+    "休战；停火协议"
+   ],
+   [
+    "prisoner exchange",
+    "换俘；交换战俘"
+   ],
+   [
+    "take it with a grain of salt",
+    "半信半疑；不要全信"
+   ],
+   [
+    "take over",
+    "接管；接手"
+   ],
+   [
+    "paywall",
+    "付费墙"
+   ],
+   [
+    "rate hike",
+    "加息"
+   ],
+   [
+    "accommodative",
+    "宽松的（货币政策）"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Good morning, everyone. It is Tuesday, December fifteenth, and this is Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And this is Jordan. A possible quiet Christmas in Ukraine, a chatbot that wants to drive your computer, and Japan doing something it has not done in thirty-one years."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Biggest story first. At the G twenty summit in Miami on Monday, President Trump announced that Russia and Ukraine have agreed to a Christmas ceasefire."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "This is the third holiday pause now, after New Year and Orthodox Christmas in January. The new one covers December twenty-fourth through December twenty-sixth."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Trump said the Christmas piece had been added only about twenty minutes earlier, and he wants the pauses made permanent. Russia defense ministry confirmed the pause, although its order ends just after midnight on December twenty-sixth, so the exact hours are worth watching."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "That is why some European leaders sounded skeptical. A truce on paper is wonderful, but everyone wants to see it hold, especially since fighting was still reported on Monday."
+   },
+   {
+    "speaker": "Alex",
+    "text": "One more human piece is happening right now. A prisoner exchange of about three thousand four hundred soldiers is expected today and tomorrow."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "If Christmas really is quiet, it would be the first since the full-scale invasion began nearly five years ago. Fingers crossed."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Your line for this one is simple and hopeful. Did you hear Russia and Ukraine agreed to a Christmas ceasefire? I really hope it actually holds."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Speaking of things moving fast, have you seen what OpenAI launched on Monday? It is called Skydive, and the name is only slightly dramatic."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Skydive is a new mode in the ChatGPT app for Mac computers. It watches a live video feed of your screen, so it can click, type, and move between apps while you are still talking."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "You give instructions by voice or typing, and it often starts before you finish the sentence. OpenAI says it reacts seventeen times faster than its older computer-use feature."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That speed is the company claim, so take it with a grain of salt. Still, it feels less like sending a robot off to do homework, and more like a very fast assistant sitting beside you."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And you can take over at any moment just by moving your own mouse, which I appreciate. OpenAI also says screen images, video, and audio are not saved and will not be used for training."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Most of us cannot try it yet. It is only for Pro users in some regions and Business Premium users. Free and Plus users wait, and there is no Windows version."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So the future is here, it is just behind a paywall and only on a Mac. Classic."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Here is your stealable line. Did you hear ChatGPT can now drive your Mac while you talk to it? Would you actually trust it with your mouse?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "I would trust it with my messy downloads folder. My email, absolutely not."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Fair. Our money story takes us to Japan, where the central bank is about to do something small sounding and historic."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "The Bank of Japan is expected to raise its policy rate on Friday from one point two five percent to one point five percent. That would be the highest level in thirty-one years, since nineteen ninety-five."
+   },
+   {
+    "speaker": "Alex",
+    "text": "And it would be the third rate hike this year, after increases in June and September. For a country famous for near-zero rates, that pace is a real change of direction."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "The reason is inflation around the bank two percent target, a weak yen, and upbeat companies. A survey on Monday showed large manufacturers at their most confident since nineteen ninety-one."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Even after the hike, the bank is expected to call financial conditions still loose, or accommodative. One point five percent counts as loose in Japan, which tells you how low rates were."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Economists expect another hike by the end of March, and possibly two percent before twenty twenty-eight. Planning a Japan trip? The yen conversation is not going away."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Your line for this one works at any office coffee machine. Did you hear Japan is raising rates to a thirty-one year high on Friday? Cheap yen era might really be ending."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "A hopeful Christmas truce, a chatbot with its hands on the mouse, and Japan slowly saying goodbye to free money. That is your Tuesday."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Thanks for starting your day with us. Take care, and we will see you tomorrow."
+   }
+  ]
  }
 ]
