@@ -13734,5 +13734,167 @@
         "text": "Thanks for starting your day with us. Take care, and we will see you tomorrow."
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "茶水间英文 - 12月17日 | 油轮触雷起火、谷歌十亿和解、吉伊卡哇称霸",
+    "word_count": 795,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-17.mp3",
+    "hook": "Tankers burn in Hormuz, Google pays $1B for an AI off switch, and Chiikawa rules Japan's box office",
+    "summary": "伊朗称两艘油轮在霍尔木兹海峡触雷起火但未经独立证实，谷歌支付十亿美元让学校和家长可关掉搜索里的AI，日本动漫靠吉伊卡哇创下收入纪录。",
+    "topics": [
+      {
+        "name": "油轮触雷起火",
+        "start": 2,
+        "end": 7
+      },
+      {
+        "name": "谷歌十亿和解",
+        "start": 8,
+        "end": 15
+      },
+      {
+        "name": "吉伊卡哇称霸",
+        "start": 16,
+        "end": 22
+      }
+    ],
+    "quickq": null,
+    "vocab": [
+      [
+        "chokepoint",
+        "咽喉要道；瓶颈"
+      ],
+      [
+        "catch fire",
+        "起火；着火"
+      ],
+      [
+        "by default",
+        "默认情况下"
+      ],
+      [
+        "parental consent",
+        "家长同意"
+      ],
+      [
+        "opt out",
+        "选择退出；不参加"
+      ],
+      [
+        "switch off",
+        "关掉"
+      ],
+      [
+        "highest-grossing",
+        "票房最高的"
+      ],
+      [
+        "box office",
+        "票房"
+      ]
+    ],
+    "turns": [
+      {
+        "speaker": "Alex",
+        "text": "Good morning, everyone. It is Thursday, December seventeenth, and this is Alex."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "And this is Jordan. Oil tankers on fire in a famous chokepoint, Google paying one billion dollars over A I for kids, and a tiny fluffy creature ruling Japanese cinemas."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Biggest story first. Iran says two oil tankers exploded and caught fire on Thursday in the east of the Strait of Hormuz after striking naval mines."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The Revolutionary Guards navy says the ships were moving crude oil from one tanker to another, had switched off their identification systems, and were using routes Iran calls unauthorized. Reuters says it could not independently verify the report."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That caution matters in one of the great energy chokepoints of the world. Iran has warned ships away from routes it does not administer, while the United States Central Command said on Sunday that the main transit routes were cleared of sea mines earlier this year and remain clear."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Tehran says it will not reopen the waterway unless Washington meets its demands, including an end to the American naval blockade. So every new tanker report lands straight in the oil market."
+      },
+      {
+        "speaker": "Alex",
+        "text": "On Thursday morning, Brent crude rose about six tenths of one percent to eighty-six dollars and sixty-eight cents a barrel. Not a panic, but a narrow strip of water can still move prices everywhere."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Your line for this one is ready to steal. Did you hear Iran says two more oil tankers caught fire in the Strait of Hormuz? Nobody has independently confirmed it yet, and oil prices still ticked up."
+      },
+      {
+        "speaker": "Alex",
+        "text": "From turning ships around to turning software off. Google has agreed to pay one billion dollars to settle claims from the United States Federal Trade Commission over A I tools for children."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "It is the largest settlement so far under the American children's online privacy law. The commission accused Google of turning on its Gemini chatbot by default for children under thirteen without properly telling parents or getting parental consent."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Google did not admit the allegations, but the practical change is easy to picture. In the coming months, school administrators around the world can choose a version of Google Search with no A I Overviews, no A I Mode, and no Lens."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The plain old tabs stay. Web, images, videos, news, and books. Parents can make the same choice at home through Family Link, and they will also be able to switch off Gemini itself."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That opt out is the heart of the story. Schools had complained that they could not keep the search engine while removing the A I chat layer, and parents said the choice was made for them."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "For years, the pitch was A I everywhere, all the time. This week, one of the biggest companies on earth agreed that sometimes the feature people want most is an off switch."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Here is your stealable line. Did you hear Google is paying one billion dollars so schools and parents can switch the A I off in Search? The off switch just became a headline feature."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "I would like an off switch for half the apps on my phone, and I am well over thirteen."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Fair. Our lighter story comes from Japan, where anime had what The Japan Times calls a monster year, led by a very small monster."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Chiikawa, a tiny fluffy creature who started as a social media post in twenty seventeen, starred in the highest-grossing movie in Japan this year. The film came out in July, is still playing in some theaters, and has earned about nineteen point five billion yen at the domestic box office."
+      },
+      {
+        "speaker": "Alex",
+        "text": "That is roughly one hundred and twenty million dollars, ahead of live action films and much bigger anime franchises. Detective Conan was the other box office ruler, while audiences abroad kept streaming."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "The industry numbers are just as striking. Japan's anime market reached a record four point four five trillion yen in twenty twenty-five, up about sixteen percent in a year, and the overseas market is now larger than the domestic one."
+      },
+      {
+        "speaker": "Alex",
+        "text": "The export is streaming, merchandise, licensing, events, and characters people carry on their bags far from Tokyo."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "There is something sweet about the scale of it. The biggest cultural export story of the year is being carried by a character who looks like he needs a hug and a snack."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Your line for this one works with almost anyone. Did you hear a tiny fluffy character made Japan's biggest movie of the year? Anime revenue just hit a record four point four five trillion yen."
+      },
+      {
+        "speaker": "Jordan",
+        "text": "Tankers in a chokepoint, an off switch for school A I, and Chiikawa conquering the box office. That is your Thursday."
+      },
+      {
+        "speaker": "Alex",
+        "text": "Thanks for starting your day with us. Take care, and we will see you tomorrow."
+      }
+    ]
   }
 ]
