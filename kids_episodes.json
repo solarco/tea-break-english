@@ -8019,10 +8019,10 @@
   ]
  },
  {
-  "date": "2026-12-15",
-  "title": "小小英文新鲜事 - 1215 | 兔子卷饼、千万颗星星、耐热变形虫",
+  "date": "2026-12-17",
+  "title": "小小英文新鲜事 - 1217 | 兔子卷饼、千万颗星星、耐热变形虫",
   "word_count": 438,
-  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-15.mp3",
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-17.mp3",
   "stories": [
    "兔子卷饼",
    "千万颗星星",
@@ -8059,7 +8059,7 @@
   "turns": [
    {
     "speaker": "Mia",
-    "text": "Hi friends! It is Tuesday, December fifteenth, and I am Mia!"
+    "text": "Hi friends! It is Thursday, December seventeenth, and I am Mia!"
    },
    {
     "speaker": "Lina",
@@ -8257,228 +8257,6 @@
     "story": "耐热变形虫",
     "url": "https://www.sciencenews.org/wp-content/uploads/sites/2/2026/09/092126_JB_fireamoeba_main.jpg?w=1030",
     "credit": "显微镜下的火焰变形虫正在分裂成两个，蓝色的是 DNA，粉色的是连接两边的细丝。（研究团队，via Science News）"
-   }
-  ]
- },
- {
-  "date": "2026-12-17",
-  "title": "小小英文新鲜事 - 1217 | 比硬币轻的鼩鼱、史莱姆超蓝鲸、五亿年海藻",
-  "word_count": 442,
-  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2026-12-17.mp3",
-  "stories": [
-   "比硬币轻的鼩鼱",
-   "史莱姆超蓝鲸",
-   "五亿年海藻"
-  ],
-  "word_of_day": [
-   "stretch",
-   "拉伸；伸展"
-  ],
-  "ending_game": "小挑战：把手臂伸得像蓝鲸一样宽，再教一个人 stretch 这个词，并讲一个今天听到的故事！",
-  "vocab": [
-   {
-    "en": "stretch",
-    "zh": "拉伸；伸展",
-    "def": "Stretch means to pull something and make it longer.",
-    "ex_en": "Stretch the slime slowly.",
-    "ex_zh": "慢慢拉伸史莱姆。"
-   },
-   {
-    "en": "shrew",
-    "zh": "鼩鼱",
-    "def": "A shrew is a very small mammal with a pointy nose.",
-    "ex_en": "The tiny shrew hides in the forest.",
-    "ex_zh": "小鼩鼱藏在森林里。"
-   },
-   {
-    "en": "seaweed",
-    "zh": "海藻",
-    "def": "Seaweed is a plant like living thing that grows in the sea.",
-    "ex_en": "Red seaweed grows on rocky shores.",
-    "ex_zh": "红色海藻长在岩石海岸边。"
-   }
-  ],
-  "turns": [
-   {
-    "speaker": "Mia",
-    "text": "Hi friends! It is Thursday, December seventeenth, and I am Mia!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "And I am Lina! Today: a teeny tiny shrew, super stretchy slime, and very old seaweed!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Teeny tiny? Whoa, hold on, my ears just perked up!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Story number one! Scientists found a brand new mammal in the mountains of Colorado!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "A new one? It is called the mee poo VOOCH shrew, and that name means tiny."
-   },
-   {
-    "speaker": "Lina",
-    "text": "How tiny are we talking?"
-   },
-   {
-    "speaker": "Mia",
-    "text": "About three inches long, and lighter than a nickel coin!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Lighter than a coin? I could carry it in my sock!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Ha, please do not! It lives high in the san HWAHN Mountains, hiding in the forest."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Was it playing hide and seek for a long time?"
-   },
-   {
-    "speaker": "Mia",
-    "text": "That tickles my brain, because yes! It is the first new land mammal found this way in eighty eight years."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Eighty eight years! That is a champion hider!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Scientists found only nine so far, so they will search gently for more."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Story number two! A ten year old girl stretched slime longer than a blue whale!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Longer than the biggest animal on Earth? Lina, my jaw just dropped!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Madison made her own slime recipe at home in Pennsylvania."
-   },
-   {
-    "speaker": "Mia",
-    "text": "In thirty seconds, she stretched it almost thirty five meters!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "That is longer than a whole classroom, and another classroom, and another!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "You are on fire today! Guinness put her stretch on its best kids list this week."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Could I stretch slime across the playground?"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Maybe with practice, and a grown up helping with sticky cleanup!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Sticky fingers, sticky toes, sticky everything!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Story number three! Red seaweed has stayed almost the same for five hundred million years!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Five hundred million? That seaweed is older than dinosaurs!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Way older! Scientists call it ahn FELT ee ah, and only three kinds are alive today."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Did it just follow its favorite beach around the world?"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Clever thinking! As continents slowly moved, it kept finding cold rocky coastlines."
-   },
-   {
-    "speaker": "Lina",
-    "text": "Same haircut for five hundred million years!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Ha ha, and it still works! Its body changed very, very little."
-   },
-   {
-    "speaker": "Lina",
-    "text": "I change my hairstyle every week!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "And now, our Word of the day!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "The word is stretch! Stretch means to pull something and make it longer. Say it with us, friends! Stretch!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Stretch! Like Madison and her amazing slime!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Say it again! Stretch!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "STRETCH!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Now, a tiny challenge for you!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Stretch your arms as wide as you can, like a friendly blue whale!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "Then teach someone the word stretch, and tell them one story from today!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "Tiny shrew, stretchy slime, or ancient seaweed. You pick!"
-   },
-   {
-    "speaker": "Mia",
-    "text": "That is all for today, friends!"
-   },
-   {
-    "speaker": "Lina",
-    "text": "See you next time! Stay curious, and keep stretching your ideas!"
-   }
-  ],
-  "photos": [
-   {
-    "story": "比硬币轻的鼩鼱",
-    "url": "https://s.w-x.co/wxnext/img/new-shrew-121626.jpg?format=auto&optimize=medium&width=1600&quality=60",
-    "credit": "科学家手里捧着的 Miipuvuchi 鼩鼱博物馆标本，带编号标签；这是保存的标本，不是野外活的。（CU Boulder，via weather.com）"
-   },
-   {
-    "story": "史莱姆超蓝鲸",
-    "url": "https://kids.guinnessworldrecords.com/news/2026/12/images/best-of-2026-stretchiest-slime-kids.jpg",
-    "credit": "Madison 在拉她自制的史莱姆，桌上是做史莱姆的材料。（Guinness World Records）"
-   },
-   {
-    "story": "五亿年海藻",
-    "url": "https://scx1.b-cdn.net/csz/news/800a/2026/living-fossil-seaweed.jpg",
-    "credit": "韩国海岸岩石上的 Ahnfeltia 红色海藻，就是五亿年没怎么变样的那一种。（Hwan Su Yoon，via phys.org / University of East Anglia）"
    }
   ]
  }
