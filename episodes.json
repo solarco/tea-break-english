@@ -14556,5 +14556,163 @@
     "text": "That is your Monday coffee chat sorted. Stay warm, check on your friends, and we will see you tomorrow."
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "茶水间英文 - 12月22日 | 西雅图雪灾、AI进纳斯达克、日本利率新高",
+  "word_count": 805,
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-22.mp3",
+  "hook": "Seattle buried before Christmas, Anthropic crashes the Nasdaq-100, and Japan hikes rates to a 31-year high",
+  "summary": "西雅图圣诞前大雪致数百航班取消、约35万户停电；Anthropic上市一个多月挤进纳斯达克100；日本加息至31年最高，日元依然疲软。",
+  "topics": [
+   {
+    "name": "西雅图雪灾",
+    "start": 2,
+    "end": 8
+   },
+   {
+    "name": "AI进纳斯达克",
+    "start": 9,
+    "end": 15
+   },
+   {
+    "name": "日本利率新高",
+    "start": 16,
+    "end": 21
+   }
+  ],
+  "quickq": [],
+  "vocab": [
+   [
+    "to a standstill",
+    "完全停滞；陷入瘫痪"
+   ],
+   [
+    "stranded",
+    "被困住的；滞留的"
+   ],
+   [
+    "tarmac",
+    "停机坪"
+   ],
+   [
+    "index fund",
+    "指数基金"
+   ],
+   [
+    "fast entry",
+    "快速入选（跳过常规等待期）"
+   ],
+   [
+    "market value",
+    "市值"
+   ],
+   [
+    "policy rate",
+    "政策利率"
+   ],
+   [
+    "barely budged",
+    "几乎没动；纹丝不动"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Good morning, everyone. It is Tuesday, December twenty-second, and this is Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And this is Jordan. Seattle got buried in snow just before Christmas, an A I company jumped into a famous stock index in about a month, and Japan raised interest rates to a level nobody there has seen in decades."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Let us start in Seattle, because a surprise snowstorm basically brought the whole city to a standstill on Monday. About five inches of snow fell, which sounds small, but Seattle normally gets only about six inches in an entire year."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So one storm delivered almost a whole season of snow at once."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Exactly, and the timing could hardly be worse, right in the middle of Christmas travel week. At Seattle Tacoma International Airport, all three runways closed at one point on Sunday because of snow and ice. Sunday alone brought three hundred twelve canceled flights, and Monday added ninety more cancellations."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And some passengers were not just delayed, they were stranded. I read that people on one Alaska Airlines flight sat on the tarmac for hours because no gates were available, and other travelers woke up Monday morning still inside the airport."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The power situation was rough too. About three hundred fifty thousand customers around Puget Sound were still without electricity on Monday afternoon. Utilities could not even say when the lights would come back, so a dark Christmas was a real possibility for a lot of families."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "That is the part that gets me. Five inches of snow, and suddenly hundreds of thousands of people might spend Christmas by candlelight, and not the romantic kind."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Here is a line you can steal for that one. Did you hear Seattle got almost a whole year of snow in one storm, right before Christmas?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Speaking of things moving faster than expected, Anthropic just joined the Nasdaq one hundred on Monday, barely a month after the company first started trading on the stock market."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is the company behind the Claude chatbot, and the speed is the story. Anthropic began trading on November nineteenth, and by Friday its shares had jumped almost thirteen percent in one day, pushing the company's market value above two trillion dollars for the first time."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Two trillion, in about a month of trading. And joining the Nasdaq one hundred is not just a trophy, right? It changes who owns the stock."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Right. Plenty of index funds copy the Nasdaq one hundred, so those funds now have to hold Anthropic shares. That means millions of ordinary investors suddenly own a little piece of the company through their retirement accounts, whether they chose it or not. One estimate said index funds needed to buy roughly twelve point seven billion dollars worth of the stock."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So your fund did the shopping for you, and it bought the most expensive item in the store."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Nasdaq even used a new fast entry rule that lets very large new listings skip the usual waiting period. Anthropic got in after just over four weeks instead of the usual three months."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "A stealable line for this one could be, so apparently your index fund just bought Anthropic for you, whether you asked it to or not."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Now let us hop across the Pacific, because Japan just did something it has not done since nineteen ninety-five. On Monday, the Bank of Japan rate hike took effect, lifting its policy rate to one point five percent."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "One point five percent still sounds low to American ears, but for Japan that is a thirty-one year high. This was already the third rate increase of the year, and the first time since nineteen eighty-nine that the bank raised rates three times in one calendar year."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The reason is inflation. Core consumer prices in Japan rose two point six percent in November from a year earlier, the fastest pace in a year and above the bank's two percent target. A weak yen makes imported food and energy more expensive."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And here is the funny part. Even after the hike, the yen stayed weak, trading above one hundred sixty-one to the dollar, because the central bank governor would not promise when the next increase might come."
+   },
+   {
+    "speaker": "Alex",
+    "text": "So borrowing in Japan costs more than it has in decades, savers finally earn a little more, and yet the currency barely budged. Economists expect another increase to one point seven five percent by around March."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Here is your line to steal. Did you hear Japan raised interest rates to a thirty-one year high, and the yen still barely moved?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is our three for today. Wherever you are traveling this week, we hope your flights take off on time and your lights stay on."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And if the snow or the markets surprise you anyway, at least now you have something to talk about. See you tomorrow, everyone."
+   }
+  ]
  }
 ]
