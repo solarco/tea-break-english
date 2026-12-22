@@ -14714,5 +14714,175 @@
     "text": "And if the snow or the markets surprise you anyway, at least now you have something to talk about. See you tomorrow, everyone."
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "title": "茶水间英文 - 12月23日 | 星舰双接、Claude升级、富士救援收费",
+  "word_count": 891,
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-23.mp3",
+  "hook": "SpaceX catches its whole rocket, free Claude gets smarter, and Mount Fuji starts a rescue taxi meter.",
+  "summary": "SpaceX首次把星舰助推器与飞船两截都从空中接住、完整回收；Anthropic发布Claude 5.6，免费用户默认升级且不加价；日本计划对淡季富士山直升机救援按分钟收费。",
+  "topics": [
+   {
+    "name": "星舰双接",
+    "start": 2,
+    "end": 9
+   },
+   {
+    "name": "Claude升级",
+    "start": 10,
+    "end": 16
+   },
+   {
+    "name": "富士救援收费",
+    "start": 17,
+    "end": 24
+   }
+  ],
+  "quickq": [],
+  "vocab": [
+   [
+    "catch something in midair",
+    "在半空中接住某物"
+   ],
+   [
+    "booster",
+    "助推器；火箭的第一级"
+   ],
+   [
+    "upper stage",
+    "上面级；火箭的第二级"
+   ],
+   [
+    "default",
+    "默认的；预设的"
+   ],
+   [
+    "safeguard",
+    "安全防护措施"
+   ],
+   [
+    "off-season",
+    "淡季的；非官方开放季节的"
+   ],
+   [
+    "reckless",
+    "鲁莽的；不顾后果的"
+   ],
+   [
+    "complimentary",
+    "免费赠送的"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Good morning, everyone, and welcome to Watercooler Chat. It is Wednesday, December twenty-third, and I am Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And I am Jordan. Two days before Christmas, and somehow the biggest gift wrapping story of the week involves a rocket the size of a skyscraper."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is a fair tease, because SpaceX just did something no one has ever done before. On Monday, its Starship rocket lifted off from Starbase in Texas, and about six and a half minutes later, the giant booster came back down and the launch tower caught it in midair with two steel arms."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Caught it. Not landed it on legs, not splashed it into the ocean. Caught it, like the tower was grabbing a falling bottle off a shelf."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Exactly, and that was only half the trick. The upper stage kept going into orbit, released twenty-four Starlink satellites, and then circled the Earth for roughly twenty-two and a half hours."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And then on Tuesday afternoon, it came home too, and the same tower arms caught the ship itself. So both halves of the rocket flew, did their jobs, and returned to the pad that launched them."
+   },
+   {
+    "speaker": "Alex",
+    "text": "SpaceX said it plainly afterward. This was the first time an orbital launch vehicle was fully recovered back on the launch pad. Earlier boosters had been caught before, and a ship was caught last month, but never both from the same flight."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "What I love is the nickname for the tower. The arms are called chopsticks, and the whole system is Mechazilla. Somewhere out there, an engineer got to name a forty story robot after a movie monster, and honestly, it earned it."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The practical point matters too. If you can catch and reuse both stages, flying to orbit gets cheaper, the same way reusing an airplane beats throwing one away after every trip."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Here is a line you can steal for that one. Did you hear SpaceX just caught its whole rocket out of the air, both halves, for the first time ever?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "From rockets that come home to software that upgrades itself, Anthropic released two new Claude models on Monday, Opus five point six and Sonnet five point six."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And the headline for most people is not the fancy name. It is that Sonnet five point six is now the default model for free Claude accounts, so anyone using Claude on a phone or the web gets the upgrade without paying a cent."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Prices for developers stayed exactly the same as the previous generation, which is unusual in a year when everything else seems to get more expensive. Anthropic says the new models are stronger at coding, analysis, and design work."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "There is a catch worth knowing about, though. The company said it actually delayed the release of Opus to strengthen its safety protections, and some sensitive requests will now be handed off to an older, less capable model, with the user told about the switch."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is a pretty honest trade. A smarter model, but with a bouncer at the door for the riskiest questions. Anthropic also doubled usage limits for many paid plans through the holidays, until January third."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So if your coworker suddenly seems twice as productive over Christmas, it might not be the eggnog. It might be the chatbot."
+   },
+   {
+    "speaker": "Alex",
+    "text": "A stealable line for this one could be, so apparently the free version of Claude just got a big upgrade, and nobody had to pay extra for it."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Speaking of paying extra, let us talk about a mountain that is about to start sending bills. Japan plans to charge climbers who need a helicopter rescue on Mount Fuji outside the official climbing season."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The Yamanashi side of the mountain announced the plan on Tuesday. The fee would be about ten thousand three hundred yen for every five minutes the helicopter is in the air, roughly sixty-four dollars each time the meter ticks."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And a typical rescue takes about an hour, so the bill could reach around one hundred twenty-four thousand yen. That is real money for a hike you were not supposed to be taking in the first place."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The official season runs from early July to early September. Outside that window, the mountain is snow covered and dangerous, yet people still climb it, sometimes in sneakers, and rescue crews have to go up after them."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "To be fair, the plan is not pure punishment. Climbers who file their plans in advance and bring proper gear would pay less, or possibly nothing. The target is the reckless crowd, not the prepared one."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The neighboring Shizuoka side is planning a similar charge, a bit higher per five minutes. If the local assembly approves the Yamanashi plan, the fees would start in September of twenty twenty-seven."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "I respect the logic. The mountain is free to admire, free to photograph, but if a helicopter has to pluck you off it in January, the ride home is not a complimentary shuttle."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Here is your line to steal. Did you hear Japan wants to charge off season Mount Fuji climbers by the minute for helicopter rescues?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "That is our three for today. A rocket caught twice, a chatbot upgraded for free, and a mountain with a taxi meter."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Wherever you are this week, we hope your travels are smooth, your gifts are wrapped, and nobody needs a helicopter. See you tomorrow, everyone."
+   }
+  ]
  }
 ]
