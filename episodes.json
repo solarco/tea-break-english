@@ -15682,5 +15682,175 @@
     "text": "Wherever you are starting your week, we hope the headlines calm down, your health questions get honest answers, and your team gives you something to cheer about. See you tomorrow, everyone."
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "title": "茶水间英文 - 12月29日 | 美军空袭古巴、圣诞盗币案、小猴追悼会",
+  "word_count": 829,
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-29.mp3",
+  "hook": "American bombs over Havana, an eighty-six-million-dollar Christmas crypto heist, and a bronze statue for a tiny monkey",
+  "summary": "美军空袭哈瓦那港，古巴要求联合国紧急开会；Coinbase 圣诞被盗约 8600 万美元；日本为小猴 Punch 办追悼会、立铜像。",
+  "topics": [
+   {
+    "name": "美军空袭古巴",
+    "start": 2,
+    "end": 7
+   },
+   {
+    "name": "圣诞盗币案",
+    "start": 8,
+    "end": 15
+   },
+   {
+    "name": "小猴追悼会",
+    "start": 16,
+    "end": 23
+   }
+  ],
+  "quickq": [],
+  "vocab": [
+   [
+    "retaliate",
+    "报复；反击"
+   ],
+   [
+    "posture",
+    "姿态；立场（could change its posture 改变姿态）"
+   ],
+   [
+    "heist",
+    "抢劫；盗窃大案"
+   ],
+   [
+    "exploit a bug",
+    "利用漏洞"
+   ],
+   [
+    "corporate cash",
+    "公司自有资金"
+   ],
+   [
+    "crumbs",
+    "碎屑；九牛一毛"
+   ],
+   [
+    "hand-raised",
+    "人工喂养长大的"
+   ],
+   [
+    "memorial service",
+    "追悼会"
+   ],
+   [
+    "bronze statue",
+    "铜像"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Good morning, and welcome to Watercooler Chat. It is Tuesday, December twenty ninth. I am Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And I am Jordan. We have a very serious headline to start with today, then a Christmas crime story with a very large price tag, and finally a small monkey in Japan who is getting a proper farewell."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The big story is Cuba. Early on Monday morning, United States fighter jets struck a military facility and a naval shipyard in the port of Havana. President Donald Trump said the goal was to eliminate what he called Cuba's offensive drone and missile program."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And Cuba pushed back hard on that explanation. President Miguel Diaz-Canel said Cuba had no offensive weapons meant to strike United States territory, and Cuban officials said one person was injured in the blasts."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Reuters reported that four F thirty five jets dropped small diameter bombs at just before three in the morning Havana time, and that Cuba did not fire back. Trump told the Wall Street Journal that more strikes were not expected, but he also warned that the posture could change if Cuba retaliated."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "That word retaliate is doing a lot of work there. Cuba has now asked for emergency meetings of the United Nations Security Council and the General Assembly, and lawmakers in Washington are arguing about whether this was necessary at all."
+   },
+   {
+    "speaker": "Alex",
+    "text": "It is also worth saying what we do not know. American officials have not publicly shown evidence for the drone program claim, and Cuba says the site did ordinary industrial work, like repairing train motors and fishing boats."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So the honest small talk version is this. Did you hear the United States bombed a port in Havana overnight, and now everyone is arguing about why?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "Oh, and speaking of things happening while everyone was asleep, did you hear about the Christmas Day heist at Coinbase?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "I did, and the numbers are wild. Coinbase is the big American cryptocurrency exchange, and on Christmas morning its security chief said a deposit processing bug had been exploited to take a small amount of corporate cash."
+   },
+   {
+    "speaker": "Alex",
+    "text": "A small amount. Then the blockchain trackers started counting, and they estimated about eighty six million dollars moved out across roughly forty wallets, mostly in a dollar linked coin called U S D C."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "To be fair, Coinbase has not confirmed that number, and it says customer funds were not touched and no customer accounts were accessed. The bug has been patched, and the company says it is pursuing the people responsible."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Still, eighty six million dollars is more than the roughly sixty two million dollars of operating income Coinbase reported for the whole third quarter. Calling that small is a bold choice of words."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "A tiny slice has already been frozen at a rival exchange, about six hundred thousand dollars, which is real money to you and me but basically crumbs in this story."
+   },
+   {
+    "speaker": "Alex",
+    "text": "And the stock fell about four percent on Monday, the first trading day after the holiday, which tells you investors were not thrilled either."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So here is a line you can steal. Apparently someone found a bug at Coinbase on Christmas and walked away with more than the company made last quarter."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Okay, I need something gentler after bombs and eighty six million dollars, so let me tell you about Punch."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Punch the monkey. I remember Punch. He was the baby Japanese macaque at a zoo in Ichikawa, near Tokyo, who clung to a stuffed orangutan everywhere he went."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is him. He was born in July of twenty twenty five, his mother could not care for him, and zookeepers hand raised him. The plush toy became his comfort blanket, and videos of him hugging it went viral all over the world."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And then the sad part. Punch died earlier this month, on December eleventh, after an intestinal infection. He was only about a year and four months old."
+   },
+   {
+    "speaker": "Alex",
+    "text": "On Monday, the city announced a memorial service for him on February sixth at city hall, with photos and videos of the zoo monkeys. There are also plans for a bronze statue of Punch at the zoo, after fans asked for a grave or a monument."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "A bronze statue for a one year old monkey who loved a stuffed toy. That sounds excessive until you remember how many people watched him learn to fit in with the other monkeys, one awkward hug at a time."
+   },
+   {
+    "speaker": "Alex",
+    "text": "It really is a story about comfort. Everyone has had a version of that plush orangutan, something they held onto while the world felt too big."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So if you want the gentle version for a friend, try this. Did you hear Japan is giving Punch, the monkey with the stuffed orangutan, a memorial service and a bronze statue?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "From Havana to a crypto heist to a tiny bronze monkey, that is quite a Tuesday."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "That is the watercooler for you. Thanks for listening, take care of each other, and we will see you tomorrow."
+   }
+  ]
  }
 ]
