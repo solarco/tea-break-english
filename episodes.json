@@ -15852,5 +15852,159 @@
     "text": "That is the watercooler for you. Thanks for listening, take care of each other, and we will see you tomorrow."
    }
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "title": "茶水间英文 - 12月30日 | 古巴危机升级、Claude藏检测、C罗差八球",
+  "word_count": 770,
+  "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-daily-manifest/main/mp3/2026-12-30.mp3",
+  "hook": "Britain breaks with Trump over Cuba, Claude gets caught fingerprinting users, and Ronaldo sits eight goals from one thousand",
+  "summary": "安理会就古巴空袭开紧急会议，英国公开不支持、特朗普称还没完；Claude 曾悄悄给部分用户电脑做设备指纹识别，Anthropic 已道歉删数据；C 罗 992 球，距千球只差八球。",
+  "topics": [
+   {
+    "name": "古巴危机升级",
+    "start": 2,
+    "end": 6
+   },
+   {
+    "name": "Claude藏检测",
+    "start": 7,
+    "end": 13
+   },
+   {
+    "name": "C罗差八球",
+    "start": 14,
+    "end": 20
+   }
+  ],
+  "quickq": [],
+  "vocab": [
+   [
+    "de-escalation",
+    "缓和局势；给冲突降级"
+   ],
+   [
+    "offer refuge",
+    "提供庇护"
+   ],
+   [
+    "facilitate dialogue",
+    "促成对话"
+   ],
+   [
+    "fingerprinting",
+    "设备指纹识别（悄悄识别你的设备）"
+   ],
+   [
+    "account farm",
+    "账号农场（批量造假账号的地方）"
+   ],
+   [
+    "burn trust",
+    "消耗信任"
+   ],
+   [
+    "limping toward",
+    "一瘸一拐地挪向（艰难接近）"
+   ],
+   [
+    "sprinting at it",
+    "全力冲刺着去够"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Good morning, and welcome to Watercooler Chat. It is Wednesday, December thirtieth. I am Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And I am Jordan. Today we have a crisis that is still moving, an A I company caught checking your computer, and a soccer legend eight goals from a number nobody has ever reached."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The crisis is Cuba, and it moved fast on Tuesday. The United Nations Security Council held an emergency meeting after the American strikes on Havana, and President Donald Trump warned that he is not finished. He said America could go all the way, and warned of a stronger attack if Cuba retaliates."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And the pushback is now coming from close allies, not just from Havana. Britain's foreign secretary, Ed Miliband, said on Tuesday that the United Kingdom cannot support the strikes, because it has not seen evidence that would justify them under international law. Britain was not even informed in advance, a striking admission from America's closest ally."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Miliband called for de-escalation and dialogue, and said the problems of Cuba will not be solved by military means. Meanwhile, Mexico is quietly preparing for a stranger possibility. Reuters reported that Mexico would consider offering refuge to Cuban officials if that helped resolve the crisis, although no such request has come yet."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "President Claudia Sheinbaum condemned the strikes and offered to help facilitate dialogue. So does this stop at one night of strikes, or become something much bigger?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "Here is a line you can steal for that conversation. Did you hear Britain says it cannot support the Cuba strikes, and Trump says he is not finished?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Speaking of finding out about things after the fact, a lot of Claude users learned this week that the app had been quietly checking their computers."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Right, this is Anthropic, the company behind Claude. From December fifteenth to December twenty seventh, its desktop app ran a hidden device check on fewer than ten percent of personal accounts. Outside developers decrypted the code, codenamed Umber Finch, and published what it could do."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And what it could do was a lot. In an offline test, researchers found it could gather one hundred thirty six fields of information, including machine identifiers and hardware serial numbers. It could even count keyboard activity in the app, though not what you typed."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Anthropic says the point was fraud prevention, catching account farms reselling Claude access. It says the test never read your chats or documents, and never ran on team or enterprise accounts."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "But Anthropic admitted the code was broader than required, and could have reached data it did not collect. The test is off, the code is being removed, and the company says it is deleting what it gathered."
+   },
+   {
+    "speaker": "Alex",
+    "text": "One Anthropic engineer apologized, saying people have every right to be upset. The goal may have been reasonable, but doing it in secret burned trust."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So here is your stealable line. Did you hear Claude was secretly fingerprinting some users' computers, and Anthropic only explained itself after developers caught it?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "Okay, from secret code to a very public countdown. Cristiano Ronaldo is eight goals away from one thousand."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Eight. The forty one year old Portuguese star has nine hundred ninety two competitive career goals, eight hundred forty six for his clubs and one hundred forty six for Portugal. No player has ever reached one thousand official senior goals."
+   },
+   {
+    "speaker": "Alex",
+    "text": "On Monday in Dubai, Ronaldo received a brand new honor called the Greatest award. The trophy carries nine hundred ninety two crystals, one per goal, with eight empty spaces for the goals still to come."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "His latest goal came on December twenty third in the Saudi Super Cup final. With ten goals in nine appearances, he is not limping toward this record. He is sprinting at it."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Ronaldo said reaching one thousand would mean more to him than his five Champions League titles, and he admitted he feels the pressure. His wife, Georgina, has joked that he should retire the moment he hits the number, but he has refused to promise that."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Lionel Messi sits on nine hundred thirty seven, so Ronaldo will almost certainly get there first, possibly this spring. His next chance is January first against league leaders Al Hilal."
+   },
+   {
+    "speaker": "Alex",
+    "text": "So if a soccer fan corners you today, try this line. Did you hear Ronaldo got a trophy with eight empty spaces, because he is eight goals from one thousand?"
+   },
+   {
+    "speaker": "Jordan",
+    "text": "A crisis in the Caribbean, a secret check on your laptop, and eight empty spaces on a trophy. That is quite a Wednesday."
+   },
+   {
+    "speaker": "Alex",
+    "text": "That is the watercooler for you. Thanks for listening, take care of each other, and we will see you tomorrow."
+   }
+  ]
  }
 ]
