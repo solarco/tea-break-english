@@ -16006,5 +16006,175 @@
     "text": "That is the watercooler for you. Thanks for listening, take care of each other, and we will see you tomorrow."
    }
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "title": "茶水间英文 - 12月31日 | 古巴拒跪、Gemini被盗、日经破六万",
+  "word_count": 795,
+  "audio": "https://raw.githubusercontent.com/solarco/tea-break-english/main/mp3/2026-12-31.mp3",
+  "hook": "Cuba refuses to kneel, a hacker steals Gemini code at Christmas, and Tokyo closes the year at a record.",
+  "summary": "特朗普称美古谈判极好，古巴总统却誓言绝不下跪；黑客圣诞期间复制走谷歌 Gemini 代码；日经指数首次年末收在六万点以上。",
+  "topics": [
+   {
+    "name": "古巴拒跪",
+    "start": 2,
+    "end": 9
+   },
+   {
+    "name": "Gemini被盗",
+    "start": 10,
+    "end": 17
+   },
+   {
+    "name": "日经破六万",
+    "start": 18,
+    "end": 24
+   }
+  ],
+  "quickq": [],
+  "vocab": [
+   [
+    "kneel",
+    "跪下；屈服"
+   ],
+   [
+    "defiant",
+    "公然反抗的；不服气的"
+   ],
+   [
+    "back channel",
+    "秘密沟通渠道；幕后渠道"
+   ],
+   [
+    "credential",
+    "登录凭证（账号密码之类）"
+   ],
+   [
+    "breach",
+    "安全漏洞事件；数据泄露"
+   ],
+   [
+    "exfiltrate",
+    "悄悄把数据偷运出去"
+   ],
+   [
+    "benchmark index",
+    "基准指数（代表市场整体的指数）"
+   ],
+   [
+    "year-end close",
+    "年末收盘价"
+   ]
+  ],
+  "turns": [
+   {
+    "speaker": "Alex",
+    "text": "Hello and welcome to Watercooler Chat. It is Thursday, December thirty first, the last day of twenty twenty six. I am Alex."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And I am Jordan. Happy almost New Year, everyone. We have a standoff over Cuba, a Christmas heist at Google, and a record finish in Tokyo to close out the year."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Let us start with Cuba, because the story took a strange turn. On Tuesday, President Donald Trump said his team was having extremely good talks with Cuba after Monday's airstrike on a naval shipyard in Havana."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "He said Secretary of State Marco Rubio had been speaking with Cuban representatives on a daily basis, even an hourly basis."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Then on Wednesday, Cuban President Miguel Diaz Canel went on state radio and sounded anything but ready to deal. He said Cuba will never kneel before the empire, and that surrendering would betray the generations who came before."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So one side says the talks are going great, and the other side says it will not kneel. That is a very defiant message to send while a back channel is supposedly open."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Trump has warned Cuba could face further attacks, and he has made clear he wants an end to the Communist government that has ruled the island for seven decades."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Diaz Canel denies Cuba's weapons ever threatened the United States. Trump says the shipyard was building powerful new weapons, and he suggested some of the technology could have come from Iran."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Havana itself was calm two days after the bombing, though police were patrolling with rifles."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Here is your stealable line for this one. Did you hear Trump says talks with Cuba are going extremely well, but Cuba's president just vowed the country will never kneel?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "Oh, and speaking of things happening behind closed doors, Google had a very unwelcome Christmas visitor."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Right. On Tuesday, Google confirmed an attacker broke into a cloud testing environment on Christmas Eve and Christmas Day and copied code from two of its Gemini models, called Gemini four Hydrogen and Gemini four Carbon."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The intruder got in through a vulnerability involving an employee credential."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Google says there are no signs that customer data, user data, or training data was touched, and no sign of an insider helping. But Alphabet still reported the breach to securities regulators as a serious incident investors needed to know about."
+   },
+   {
+    "speaker": "Alex",
+    "text": "Experts are calling it the first publicly known theft of AI technology from a leading company. And Google says it has seen a number of attempts to access, copy, or quietly exfiltrate model code from AI companies, not just itself."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Anthropic reportedly spotted similar attempts around the same time and kept the attackers out, so Google was not the only target over the holidays."
+   },
+   {
+    "speaker": "Alex",
+    "text": "The big unanswered question is what exactly was taken. Google has not said whether the stolen code includes the model weights, which are the costly end product of training and the hardest part to recreate."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "So here is a line you can steal. Did you hear a hacker used an employee credential to copy Gemini code out of Google over Christmas, while everyone was opening presents?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "From a quiet break in to a very loud finish in Tokyo. Japan's stock market just closed the year at a level it has never reached before."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "The Nikkei two hundred twenty five, Japan's benchmark index, ended its final trading session of twenty twenty six at sixty one thousand sixty points. That is the first year end close above sixty thousand in its history."
+   },
+   {
+    "speaker": "Alex",
+    "text": "It rose about half a percent on the last day, and twenty one point three percent over the full year. In points, it gained more than ten thousand seven hundred points, the biggest annual point gain on record."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And this was the fourth straight year of gains above ten percent, powered largely by hopes around AI and semiconductor companies."
+   },
+   {
+    "speaker": "Alex",
+    "text": "But here is the twist. The index is still well below its peak from late June, when it closed above seventy two thousand. So Tokyo had a record year end, after a very bumpy ride in between."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "The weak yen helped exporters, but it squeezed households, and Japanese government bond yields climbed to levels not seen since the nineteen nineties. A record index does not automatically mean everyone feels richer."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "And your stealable line. Did you hear Japan's Nikkei closed the year above sixty thousand for the first time ever, even after falling from a much higher peak in June?"
+   },
+   {
+    "speaker": "Alex",
+    "text": "A president refusing to kneel, a hacker stealing AI code at Christmas, and a record close in Tokyo. That is quite a way to end the year."
+   },
+   {
+    "speaker": "Jordan",
+    "text": "Thanks for spending twenty twenty six with us, everyone. Have a safe and happy New Year, and we will see you in twenty twenty seven."
+   }
+  ]
  }
 ]
