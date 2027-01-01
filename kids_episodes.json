@@ -9891,5 +9891,225 @@
         "text": "See you next time, friends! Keep splashing into new wonders!"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "小小英文新鲜事 - 0102 | 小沙袋鼠出袋、八百人敲颂钵、流星雨要来啦",
+    "word_count": 485,
+    "audio": "https://raw.githubusercontent.com/solarco/xiaoyuzhou-kids-manifest/main/mp3/2027-01-02.mp3",
+    "stories": [
+      "小沙袋鼠出袋",
+      "八百人敲颂钵",
+      "流星雨要来啦"
+    ],
+    "word_of_day": [
+      "pouch",
+      "育儿袋；小袋子"
+    ],
+    "ending_game": "谜语时间：我没有嘴巴，却能哼长长的歌，轻轻敲我我就嗡嗡响。我是谁？答案：颂钵！",
+    "vocab": [
+      {
+        "en": "pouch",
+        "zh": "育儿袋；小袋子",
+        "def": "A pouch is a pocket on an animal body where a baby can rest.",
+        "ex_en": "The baby wallaby sleeps in the pouch.",
+        "ex_zh": "小沙袋鼠在育儿袋里睡觉。"
+      },
+      {
+        "en": "joey",
+        "zh": "小袋鼠；小沙袋鼠",
+        "def": "A joey is a baby kangaroo or wallaby.",
+        "ex_en": "The joey hops out to play.",
+        "ex_zh": "小沙袋鼠蹦出来玩。"
+      },
+      {
+        "en": "meteor",
+        "zh": "流星",
+        "def": "A meteor is a bright streak of light in the sky.",
+        "ex_en": "We saw a meteor last night.",
+        "ex_zh": "我们昨晚看到了一颗流星。"
+      },
+      {
+        "en": "crescent",
+        "zh": "弯月；新月形",
+        "def": "A crescent is a slim curved shape like a banana moon.",
+        "ex_en": "The crescent Moon looks like a smile.",
+        "ex_zh": "弯月看起来像微笑。"
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Mia",
+        "text": "Hi friends! It is Saturday, January second, and I am Mia!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "And I am Lina! Happy New Year! Today, a baby in a pocket, singing bowls, and shooting stars!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "A baby in a pocket? What a surprise!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story one! At a zoo in Tampa, a baby wallaby peeked out of its mommy pocket."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Wallaby! Say it slowly, friends. WALL uh bee!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "WALL uh bee! Mommy Bean had her baby back in July."
+      },
+      {
+        "speaker": "Mia",
+        "text": "July? It hid in the pocket for five or six months!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "The pocket is warm and cozy, like a tiny bouncing sleeping bag."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Ha! You painted that picture perfectly, Lina!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Now it hops out to explore, then pops back in for a rest."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Out for adventure, in for a nap!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "It is the first wallaby baby at that zoo since twenty eleven."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Fifteen years of waiting, then pop, out comes a joey!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Joey means a baby wallaby. Can I keep snacks in a pocket like that?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Only if your pocket can hop, Lina!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story two makes music. In Hong Kong, eight hundred thirty six people played singing bowls together."
+      },
+      {
+        "speaker": "Mia",
+        "text": "All those bowls humming at once?"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Yes, on a big park lawn on December twenty seventh!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "That sound must have rolled over the grass like a wave!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "A singing bowl does not sing with words. You tap it, and it hums."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Hummm! My tummy would buzz like a happy bee!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "They set a world record for the biggest singing bowl group ever."
+      },
+      {
+        "speaker": "Mia",
+        "text": "More than double the old record! Wow!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "I would bring the smallest bowl and hum the loudest."
+      },
+      {
+        "speaker": "Mia",
+        "text": "That is so you, Lina. Small bowl, giant hum!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Story three looks up! Tomorrow night, shooting stars will zoom across the sky."
+      },
+      {
+        "speaker": "Mia",
+        "text": "The Quadrantid meteor shower, the first big shower of the new year!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Meteors are tiny bits of space dust that burn bright in the air."
+      },
+      {
+        "speaker": "Mia",
+        "text": "And this shower is quick. Its best show lasts only a few hours."
+      },
+      {
+        "speaker": "Lina",
+        "text": "The bits come from a space rock, part asteroid and maybe part comet."
+      },
+      {
+        "speaker": "Mia",
+        "text": "A rock comet sprinkling stardust for Earth to fly through!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "The Moon will be a slim crescent, so the sky stays dark."
+      },
+      {
+        "speaker": "Mia",
+        "text": "Wake up early with a grown up, look up, and make a wish!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "I wish for a pocket full of snacks. And now, our Word of the day!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "The word is pouch! A pouch is a pocket on an animal body where a baby can rest. Say it with us, friends! Pouch!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Pouch! Like the wallaby baby cozy pocket!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Now it is riddle time, friends!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "I have no mouth, but I can hum a long, soft song. Tap me and I buzz along. What am I?"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Think, think! No mouth, but it hums when you tap it."
+      },
+      {
+        "speaker": "Lina",
+        "text": "Time is up! The answer is a singing bowl!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "You got it, friends? Give yourselves a happy hum!"
+      },
+      {
+        "speaker": "Lina",
+        "text": "Hummm! See you next time, friends!"
+      },
+      {
+        "speaker": "Mia",
+        "text": "Keep hopping, humming, and looking up at the stars!"
+      }
+    ]
   }
 ]
